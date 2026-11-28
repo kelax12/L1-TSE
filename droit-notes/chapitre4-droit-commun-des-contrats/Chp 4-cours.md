@@ -90,7 +90,18 @@
 - **Bonne foi** : exigence d'ordre public qui s'impose à la négociation, à la formation et à l'exécution du contrat (art. 1104).
 - **Dénaturation** : fait pour le juge de déformer le sens clair d'une clause.
 - **Imprévision** : changement imprévisible de circonstances qui bouleverse l'équilibre du contrat et ouvre droit à une renégociation.
-- **Irrévocabilité** : obligation d'exécuter le contrat jusqu'à son terme, sauf accord des deux parties.
+- **Irrévocabilité** : obligation d'exécuter le contrat jusqu'à son terme, sauf accord des deux parties (art. 1193) ; ne vaut que pour les contrats à exécution successive à durée déterminée.
+- **Immutabilité** : interdiction de modifier unilatéralement le contrat ; seule la modification consensuelle est possible (art. 1193).
+- **Délai de préavis** : délai entre la notification de la volonté de mettre fin à un contrat à durée indéterminée et la date effective de fin ; fixé par la loi, par le contrat ou, à défaut, délai raisonnable.
+- **Contrat perpétuel** : contrat conclu « à vie », requalifié en contrat à durée indéterminée.
+- **Abus de résiliation** : résiliation fautive, notamment sans respect du préavis ; elle ouvre droit à des dommages et intérêts.
+- **Prorogation** : prolongation du contrat initial, décidée avant son expiration (art. 1213).
+- **Renouvellement** : naissance d'un nouveau contrat de contenu identique, en principe à durée indéterminée (art. 1214).
+- **Tacite reconduction** : renouvellement résultant de la poursuite de l'exécution après le terme (art. 1215).
+- **Effet relatif** : le contrat ne crée d'obligations qu'entre les parties (art. 1199).
+- **Opposabilité du contrat** : obligation pour les tiers de tenir compte de la situation créée par le contrat.
+- **Stipulation pour autrui** : contrat au profit d'un tiers bénéficiaire qui peut en exiger l'exécution (ex. assurance-vie) ; exception à l'effet relatif.
+- **Responsabilité in solidum** : chacun des coresponsables peut être tenu du tout, la charge finale étant répartie selon la part de chacun.
 - **Exception d'inexécution** : faculté de suspendre sa propre obligation tant que l'autre partie n'exécute pas la sienne, si l'inexécution est suffisamment grave (art. 1219).
 - **Obligation exigible** : obligation dont l'exécution peut être réclamée, son échéance étant arrivée.
 - **Mise en demeure** : dernier avertissement formel adressé au débiteur pour qu'il s'exécute dans un délai ; préalable aux remèdes judiciaires, elle fait courir les intérêts de retard.
@@ -793,11 +804,11 @@ Le juge est **lié par les clauses du contrat**. Son rôle n'est pas de dire si 
 ### 4.2 À l'égard des parties : trois conséquences
 
 1. **Elles doivent exécuter leurs obligations**, sous peine de **sanctions** (voir 4.3).
-2. **Elles ne peuvent pas modifier unilatéralement le contrat** : même déséquilibré, il s'exécute dans ses termes initiaux, sauf accord de l'autre (ce qui rejoint le refus de la lésion). Grande exception, consacrée en 2016-2018 : l'**imprévision**, quand un changement de circonstances (économique, politique, juridique, technologique…) bouleverse l'équilibre du contrat ; la partie lésée peut alors demander une renégociation (vu plus tard).
+2. **Elles ne peuvent pas modifier unilatéralement le contrat** : même déséquilibré, il s'exécute dans ses termes initiaux, sauf accord de l'autre (ce qui rejoint le refus de la lésion). Grande exception, consacrée en 2016-2018 : l'**imprévision**, quand un changement de circonstances imprévisible bouleverse l'équilibre du contrat (voir 6).
 3. **Elles doivent respecter le terme du contrat** (**irrévocabilité**) : engagées pour une durée déterminée, elles doivent aller jusqu'au bout, sauf accord mutuel (*mutuus dissensus*). Distinguer :
    - les contrats à **durée déterminée** : on va jusqu'au terme ;
    - les contrats sans terme mais **instantanés** (la vente : ils s'éteignent une fois le prix payé et la chose délivrée) ;
-   - les contrats à **durée indéterminée** (CDI de travail, mais aussi une franchise…), qui ont leur propre régime puisqu'il n'y a pas de terme à respecter (vu plus tard).
+   - les contrats à **durée indéterminée** (CDI de travail, mais aussi une franchise…), qui ont leur propre régime puisqu'il n'y a pas de terme à respecter (voir 7).
 
 ### 4.3 Les sanctions de l'inexécution
 
@@ -1000,6 +1011,111 @@ Une fois les trois conditions prouvées par la victime, le débiteur peut encore
 - **Le fait d'un tiers** : le restaurateur n'a pas reçu ses tables parce que le fournisseur du fabricant n'a pas livré la matière première.
 - **La force majeure** : un événement **extérieur** aux parties, **imprévisible** lors de la conclusion du contrat et **irrésistible** (on ne peut pas l'empêcher). Exemple : l'entrepôt du vendeur détruit par un incendie avec la chose vendue.
 
+Totale ou partielle : si la cause étrangère réunit **tous les caractères de la force majeure**, l'exonération est **totale** ; sinon (par exemple imprévisible mais pas irrésistible), elle n'est que **partielle**. Pour le fait d'un tiers ne présentant pas ces caractères, débiteur et tiers sont tenus **in solidum** : le juge répartit la charge (30/70, 50/50…) selon la part de chacun.
+
+## 6. L'immutabilité du contrat et l'imprévision
+
+Deuxième conséquence de la force obligatoire à l'égard des parties (voir 4.2).
+
+### 6.1 Le principe : l'immutabilité unilatérale
+
+- **Art. 1193** : les contrats ne peuvent être **modifiés ou révoqués que du consentement mutuel** des parties.
+- Une partie ne peut donc pas **imposer** à l'autre une modification, même si les circonstances changent ou si elle a mal apprécié son intérêt. Cela rejoint le refus de la **lésion** comme cause générale de nullité (sauf clauses abusives).
+- La **modification consensuelle** (accord de toutes les parties) reste toujours possible.
+
+Ce principe, posé en **1804**, n'a connu **aucune exception légale jusqu'en 2016**. Il est illustré par l'arrêt **Canal de Craponne** (Cass. civ., 1876) :
+
+- des conventions de 1560 et 1567 fixaient à 3 sols la redevance d'arrosage due pour l'entretien du canal ; trois siècles plus tard, les frais d'entretien avaient fortement augmenté ;
+- la cour d'appel avait accepté de réviser la redevance (30 puis 60 centimes) par équité ;
+- la Cour de cassation casse : le juge ne peut, même par équité, modifier le contrat ; l'arrêt d'appel viole l'ancien art. 1134 (force obligatoire).
+
+Ce refus était jugé sévère pour les contrats de longue durée (15, 20, 30 ans), exposés à des événements imprévisibles sans négligence des parties. La jurisprudence avait amorcé une évolution (arrêts **Huard**, 1992, et **Chevassus-Marche**, 1998 ; arrêt du 16 mars 2004 distinguant lésion et imprévision), mais sans régime précis ni force de principe : un juge n'est pas tenu de suivre les précédents.
+
+### 6.2 L'exception : l'imprévision (art. 1195)
+
+Consacrée par l'ordonnance de **2016** (ratifiée en 2018), l'imprévision est souvent présentée comme **le changement le plus important** de la réforme.
+
+**À ne pas confondre avec la lésion** :
+
+| | Lésion | Imprévision |
+|---|---|---|
+| Moment du déséquilibre | Dès la **formation** du contrat | **En cours d'exécution** |
+| Origine | Mauvaise appréciation des parties | Événement **imprévisible** survenu après la conclusion |
+| Régime | En principe indifférente (sauf exceptions) | Droit de demander une **renégociation** |
+
+**Trois conditions cumulatives** (al. 1) — à défaut, retour au principe d'immutabilité :
+
+1. **Un changement de circonstances imprévisible** lors de la conclusion du contrat, quelle que soit sa nature (économique, législative, technologique, numérique…).
+2. **Une exécution devenue excessivement onéreuse** pour le débiteur : pas **impossible** (sinon c'est la force majeure), mais très coûteuse. La loi ne fixe **aucun seuil** : le juge apprécie au cas par cas. Une exécution simplement « onéreuse » ne suffit pas.
+3. **Le débiteur n'avait pas accepté d'assumer ce risque** (pas de clause mettant l'aléa à sa charge, ex. hausse des matières premières).
+
+**Effets** :
+
+- La partie peut demander une **renégociation** à son cocontractant ; elle doit **continuer à exécuter** ses obligations pendant la renégociation.
+- En cas de **refus ou d'échec** de la renégociation (al. 2), les parties peuvent :
+  - convenir de la **résolution** du contrat, à la date et aux conditions qu'elles fixent ;
+  - ou demander **d'un commun accord** au juge d'**adapter** le contrat.
+- À défaut d'accord **dans un délai raisonnable**, le juge peut, **à la demande d'une seule partie**, **réviser** le contrat ou y **mettre fin** à la date et aux conditions qu'il fixe. Il reste lié par l'objet de la demande.
+
+En pratique, c'est le **débiteur** qui a intérêt à saisir le juge, puisqu'il doit continuer à exécuter aux conditions initiales ; le délai raisonnable empêche le créancier de faire traîner les choses. Le dispositif est **incitatif** pour le créancier : sans être sanctionné, il a intérêt à renégocier lui-même plutôt que de subir une révision judiciaire définitive et potentiellement défavorable.
+
+**Cas pratique — le pompiste** : un pompiste lié depuis 20 ans à une compagnie pétrolière par un contrat d'approvisionnement exclusif voit un décret réduire sa marge de plus de 70 %, mettant son entreprise en péril. (Une loi nouvelle ne s'applique en principe pas aux contrats en cours, sauf si le législateur prévoit son application immédiate.)
+
+```
+Principe : immutabilité → pas de révision imposée
+Exception (art. 1195) :
+  décret imprévisible lors de la conclusion   → condition 1 ✔
+  marge –70 %, entreprise en péril             → excessivement onéreux ✔
+  aucune clause d'acceptation du risque         → condition 3 ✔
+→ demande de renégociation (en continuant d'exécuter)
+→ refus/échec → résolution amiable, ou juge (adaptation ou fin du contrat)
+```
+
+La sanction n'est pas la **nullité** (sanction de la formation) mais la **résolution** ou l'**adaptation** du contrat.
+
+## 7. L'irrévocabilité du contrat
+
+Troisième conséquence de la force obligatoire : on doit aller **jusqu'au bout** du contrat. Elle repose sur le même **art. 1193** (« révoqués » : on ne peut y mettre fin sans le consentement de l'autre). Sa portée dépend du type de contrat :
+
+| Type de contrat | Irrévocabilité ? | Régime |
+|---|---|---|
+| **Exécution instantanée** (vente) | Sans objet | S'éteint quand les obligations sont exécutées (chose délivrée, prix payé) ; les garanties (vices cachés, conformité) subsistent |
+| **Exécution successive à durée déterminée** (CDD, bail à terme) | **Oui** | On va jusqu'au terme ; une rupture anticipée unilatérale engage la **responsabilité contractuelle** |
+| **Exécution successive à durée indéterminée** (CDI, abonnement) et contrats **perpétuels** | **Non** | **Résiliation unilatérale à tout moment**, sous réserve d'un **préavis** |
+
+**Exemple du CDD** : le salarié qui part au bout de 5 mois d'un CDD de 18 mois engage sa responsabilité contractuelle ; l'employeur qui rompt hors des cas légaux doit les salaires jusqu'au terme.
+
+**Les contrats à durée indéterminée** : on ne peut être lié à vie, d'où la **requalification des contrats perpétuels** en contrats à durée indéterminée et la faculté de résiliation à tout moment. Le **délai de préavis** est le délai entre la **notification** de la volonté de mettre fin au contrat et la date effective de fin ; il évite de surprendre le cocontractant (le bailleur doit pouvoir chercher un nouveau locataire). Il est fixé :
+
+- par la **loi** (contrat de travail, bail d'habitation) ;
+- ou par le **contrat** ;
+- à défaut, le juge exige un **délai raisonnable**.
+
+**Limite : l'abus de résiliation**, notamment le non-respect du préavis. La résiliation reste efficace, mais son auteur doit des **dommages et intérêts** proportionnés au **dommage** causé (et non à la gravité de la faute).
+
+**Prorogation, renouvellement, tacite reconduction** :
+
+- **Prorogation (art. 1213)** : **prolongation du contrat initial**, décidée par les parties **avant son expiration** ; elle ne peut porter atteinte aux droits des tiers. Exemple : la prorogation d'une société au-delà de 99 ans par vote de l'assemblée générale (c'est la même société).
+- **Renouvellement (art. 1214)** : par l'effet de la loi ou l'accord des parties ; il fait naître un **nouveau contrat**, de contenu identique, mais **à durée indéterminée** sauf autre durée prévue.
+- **Tacite reconduction (art. 1215)** : les parties continuent d'exécuter leurs obligations après le terme d'un contrat à durée déterminée ; mêmes effets que le renouvellement (abonnements, bail d'habitation si le locataire reste dans les lieux).
+
+## 8. L'effet relatif du contrat
+
+Le contrat a **force obligatoire** pour les parties et un **effet relatif** à l'égard des **tiers** (ceux qui ne sont pas parties).
+
+- **Art. 1199** : le contrat ne crée d'obligations qu'entre les parties ; les tiers ne peuvent ni en demander l'exécution ni être contraints de l'exécuter. On ne peut mettre une obligation à la charge de quelqu'un qui n'a pas choisi d'être partie.
+- **Exception : la stipulation pour autrui**. Exemple de l'**assurance-vie** : conclue entre l'assureur et le souscripteur, elle permet au **bénéficiaire désigné**, tiers au contrat, d'exiger le versement du capital.
+
+**Effet relatif ≠ absence d'effet : l'opposabilité.** Les tiers doivent tenir compte de la situation créée par le contrat ; s'ils l'ignorent sciemment, ils commettent une faute.
+
+```
+Clause de non-concurrence (ancien employeur ↔ salarié)
+  salarié qui rejoint un concurrent       → responsabilité CONTRACTUELLE
+  nouvel employeur qui l'embauche
+  en connaissant la clause                → responsabilité DÉLICTUELLE (extracontractuelle)
+  → dommages et intérêts à hauteur du préjudice de l'ancien employeur
+```
+
 <!-- SOURCES INTÉGRÉES
 - Droit 7-transcript-DRAFT ✅.txt
 - Droit 8-transcript-DRAFT ✅.txt
@@ -1007,4 +1123,5 @@ Une fois les trois conditions prouvées par la victime, le débiteur peut encore
 - Droit 10-transcript-DRAFT ✅.txt
 - Droit 11-transcript-DRAFT ✅.txt
 - Droit 12-transcript-DRAFT ✅.txt
+- Droit 13-transcript-DRAFT ✅.txt
 -->

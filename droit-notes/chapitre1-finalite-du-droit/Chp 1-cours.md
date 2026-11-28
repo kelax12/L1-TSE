@@ -1,4 +1,4 @@
-# Droit — La finalité du droit
+# Droit — Première partie. La définition du droit — Chapitre 1 : La finalité du droit
 
 ## Définitions
 
@@ -51,7 +51,7 @@
 - **Coût implicite (coût d'opportunité)** : dans l'analyse économique du droit, coût lié au fait de choisir de ne pas respecter une règle (et de risquer une sanction) plutôt que de s'y conformer, lorsque ce choix est économiquement plus avantageux.
 - **École de Toulouse** : courant (Laffont, Tirole) analysant le droit à travers le contrat, conçu comme un outil pour résoudre l'asymétrie d'information entre les parties en les incitant à révéler leurs informations.
 
-## Introduction — Le lien entre la règle et la justice
+## Chapitre 1 : La finalité du droit
 
 Le lien entre une règle de droit et la finalité du droit (la justice) n'éclate pas toujours de façon évidente.
 
@@ -67,17 +67,16 @@ Cette distinction conduit à séparer la **légalité** (le fait qu'une règle a
 
 Se pose alors la question de la **source du droit** : d'où vient qu'une règle nous oblige ? Cette question est d'autant plus importante que le droit occupe aujourd'hui une place considérable (environ 20 à 30 000 lois et 80 000 décrets en droit français), au point que personne ne peut prétendre tout connaître.
 
-## Chapitre 1 — La finalité du droit
 
 Deux discours principaux se sont succédé sur la finalité du droit : le premier fait de la **justice** la finalité du droit ; le second, plus tardif, conteste cette approche pour ne retenir que l'**utilité**, en séparant le droit de la moralité.
 
-### Section 1 — La justice
+### Section 1 : La justice
 
 Le terme de justice recouvre plusieurs sens. Aristote, au IVe siècle avant Jésus-Christ, dans l'*Éthique à Nicomaque*, en propose la classification la plus aboutie.
 
-#### §1. Les divisions de la justice
+#### §1 : Les divisions de la justice
 
-**A. La justice générale**
+##### A - La justice générale
 
 La justice générale est très vaste : elle correspond à la moralité au sens large, à la conformité de la conduite d'un individu avec la morale, y compris dans son rapport aux autres êtres (on peut être injuste en étant cruel envers un animal). C'est la somme de toutes les vertus, la **vertu universelle** — l'idée grecque d'ordre et d'harmonie (le cosmos) qui s'oppose au chaos.
 
@@ -89,7 +88,7 @@ Cette justice générale a deux versants :
 
 Elle dépasse le domaine strict du droit et se rapproche de la moralité — il n'y a pas de coupure nette entre les deux : aucune société ne peut se fonder sur le meurtre, le mensonge ou le vol. Ce socle moral minimal a longtemps régi les relations entre États eux-mêmes, avant l'apparition du droit international positif au XIXe siècle, à travers des principes comme *pacta sunt servanda* (l'accord donné doit être respecté).
 
-**B. La justice particulière**
+##### B - La justice particulière
 
 La justice particulière est plus précise : elle concerne l'homme dans son rapport aux biens particuliers et aux échanges, non plus sa conduite morale générale. L'homme juste, ici, est celui qui se contente de sa part, sans prendre plus ni accepter moins — dans les deux sens. Pour un épicier, être juste, c'est rendre correctement la monnaie ; pour un débiteur, c'est honorer sa créance dans les délais.
 
@@ -124,11 +123,11 @@ Le déséquilibre entre deux masses de biens peut être :
 
 Point essentiel : dans la justice commutative, le prix de la chose échangée est **indépendant de la qualité des personnes** — une voiture vaut le même prix, que l'acheteur soit riche ou pauvre. On dit que cette justice « ne fait pas acception des personnes ». La distinction n'intervient qu'au moment de fixer la valeur de la prestation elle-même (le travail d'un cadre n'est pas rémunéré comme celui d'un manutentionnaire), mais une fois le contrat conclu, il doit être exécuté à l'identique pour tous.
 
-#### §2. Le contenu de la justice
+#### §2 : Le contenu de la justice
 
 Selon la définition romaine, la justice est « la volonté perpétuelle et constante d'attribuer à chacun son dû ». Se pose alors la question du fondement de cette dette : d'où vient qu'une chose est due ? Deux réponses, cumulatives et non exclusives l'une de l'autre : le **droit naturel** et le **droit positif**.
 
-**A. Le droit naturel**
+##### A - Le droit naturel
 
 Certaines choses sont dues par la nature même des choses, avant toute loi ou convention humaine — c'est le droit naturel, ou **jusnaturalisme**. Exemple : le droit à la réputation existe indépendamment de toute loi contre la diffamation, car il est exigé par la nature même de la vie en société (on ne peut pas soupçonner et accuser les autres sans fondement sans détruire la confiance nécessaire à la vie commune).
 
@@ -142,7 +141,7 @@ Aristote, puis Saint Thomas d'Aquin au XIIIe siècle, présentent ce droit natur
 
 Aux XVIIe-XVIIIe siècles, avec des penseurs comme Grotius, le droit naturel évolue vers le **droit naturel moderne** : on ne s'intéresse plus à la nature des choses en général, mais à la seule **raison humaine**, préfigurant le rationalisme du XVIIIe siècle. Grotius définit le droit naturel comme les principes de la raison qui font connaître qu'une action est moralement honnête ou déshonnête selon sa convenance avec une nature raisonnable et sociale.
 
-**B. Le droit positif**
+##### B - Le droit positif
 
 Le droit positif est le droit posé par une société donnée, par convention et volonté humaine. Il est nécessaire car la nature ne donne que de grandes lignes, insuffisantes à organiser une vie sociale précise. La culture ne s'oppose pas à la nature, elle la complète : l'homme est par nature sociable, mais contrairement aux animaux sociaux (comme les abeilles, dont l'organisation monarchique est fixée par la nature et ne peut jamais changer), la forme précise de la société humaine n'est pas donnée d'avance — elle relève de la raison et de la volonté des hommes.
 
@@ -150,23 +149,23 @@ Un droit positif n'est juste que s'il complète et précise le droit naturel, sa
 
 À partir du XIXe siècle, cette articulation entre droit naturel et droit positif a été remise en cause : on a commencé à affirmer que le droit positif ne tirait plus sa validité du droit naturel, mais qu'il se suffisait à lui-même. C'est la naissance du **positivisme**, qui ouvre la seconde section.
 
-### Section 2 — L'utilité
+### Section 2 : L'utilité
 
 À partir de la Révolution française, un nouveau discours se développe : il ne s'agit plus de considérer le droit comme le reflet du juste, mais comme un simple outil, sans finalité propre — ce qui déplace l'intérêt des juristes vers la seule technique. Trois courants successifs s'inscrivent dans cette perspective : le positivisme, la pensée des droits de l'homme, et la pensée économique.
 
-#### §1. Le positivisme
+#### §1 : Le positivisme
 
-**A. Le positivisme sociologique**
+##### A - Le positivisme sociologique
 
 Ce premier courant, développé par l'école historique allemande puis repris en France par Durkheim et le juriste Duguit, affirme que le droit trouve son fondement dans le **fait social** : il est le reflet de la société, des mœurs, de l'histoire et de la volonté d'un peuple à un moment donné — déterminé par l'étude sociologique. Le risque principal de cette approche est le **relativisme** : si la loi n'est que le reflet d'une opinion publique mouvante, elle ne vise plus le juste mais la simple conformité avec la majorité du moment.
 
-**B. Le positivisme étatique**
+##### B - Le positivisme étatique
 
 Ce second courant, dont le principal théoricien est **Hans Kelsen** (*Théorie pure du droit*), affirme que le droit se justifie par le seul fait qu'il émane de l'**État** : son caractère obligatoire découle de l'autorité étatique, indépendamment de toute question de justice ou de bonté. Une règle tire sa légitimité de sa seule conformité à la règle supérieure : le décret doit être conforme à la loi, la loi à la Constitution — c'est la **pyramide des normes**, un système auto-référentiel dans lequel l'État est à la fois celui qui décide et la source de sa propre légitimité.
 
 Ce système, très critiqué pour son absence de limite (l'État peut en théorie tout décider tant que la forme est respectée), a néanmoins gêné Kelsen lui-même, qui postule au-dessus de la Constitution une **norme fondamentale hypothétique** (*Grundnorm*), chaînon logique expliquant pourquoi on doit in fine obéir au système. Le positivisme s'est imposé comme la doctrine juridique majoritaire du XXe siècle, mais ses failles sont apparues nettement pendant la Seconde Guerre mondiale, ce qui a conduit à rechercher d'autres freins à la puissance de l'État.
 
-#### §2. Les droits de l'homme
+#### §2 : Les droits de l'homme
 
 Antérieure au positivisme, la pensée des droits de l'homme remonte au XVIIe siècle avec des penseurs comme **Thomas Hobbes** et la théorie du **contrat social** : l'homme naîtrait avec des droits naturels, et se mettrait en société précisément pour garantir le respect de ces droits, face au risque de tyrannie de l'État. Cette approche rompt avec la pensée antique et médiévale, qui considérait la sociabilité comme naturelle à l'homme.
 
@@ -180,21 +179,21 @@ Cette dernière génération porte un risque de banalisation : chaque communaut�
 
 De nombreux juristes cherchent aujourd'hui dans les droits de l'homme un nouveau fondement du caractère obligatoire de la règle de droit, non plus dans une nature objective mais dans le partage collectif de certaines valeurs.
 
-#### §3. La pensée économique
+#### §3 : La pensée économique
 
 À partir de la fin du XIXe siècle, des économistes se sont à leur tour intéressés au droit, en l'analysant à travers les outils de leur propre discipline.
 
-**A. L'école autrichienne**
+**L'école autrichienne**
 
 Avec des auteurs comme Menger, von Mises, Schumpeter puis surtout **Friedrich Hayek** (*Droit, législation et liberté*), cette école développe l'idée d'un **ordre spontané**, qui gère l'incertitude et l'information imparfaite. Dans la tradition libérale, l'État y est perçu comme une menace potentielle pour les individus : le droit doit avant tout **limiter l'État** et protéger les droits et libertés individuelles — propriété, respect des contrats, liberté d'entreprendre — considérés comme antérieurs et supérieurs à l'État lui-même. Hayek s'oppose ainsi frontalement au positivisme étatique de Kelsen.
 
-**B. L'école de Chicago**
+**L'école de Chicago**
 
 Développée dans les années 1960 autour de la revue *Journal of Law and Economics*, cette école affirme qu'il faut s'intéresser au droit pour évaluer le coût d'une transaction, car il influe sur l'allocation des ressources. **Richard Posner** applique la théorie des prix aux objets juridiques : une contrainte juridique (par exemple une amende) se traduit en un **prix explicite**, permettant de prédire le comportement des acteurs comme en économie.
 
 Le raisonnement s'étend aux **coûts implicites** (coûts d'opportunité) : une entreprise peut rationnellement choisir de ne pas respecter une réglementation si le coût attendu de la sanction est inférieur au coût de la mise en conformité. Cette vision purement instrumentale du droit rejoint la théorie de la rationalité des acteurs de Milton Friedman — elle explique aussi des phénomènes comme le choix, par des entreprises, d'implanter leur siège social dans la juridiction la plus avantageuse (États américains, ou pays européens comme l'Irlande).
 
-**C. L'école de Toulouse**
+**L'école de Toulouse**
 
 Avec **Jean-Jacques Laffont** et **Jean Tirole**, cette école analyse le droit de façon plus indirecte, à travers le **contrat**. Partant du constat que l'information est asymétrique entre les parties, elle cherche des mécanismes institutionnels — via le contrat — pour inciter les agents à révéler leurs informations. Tirole s'interroge notamment sur le rôle du juge : il critique la possibilité pour un juge de fixer *a posteriori* la valeur d'une chose (ce qu'il assimile à un « hold-up »), et lui préfère la détermination *a priori* de cette valeur par le contrat lui-même.
 

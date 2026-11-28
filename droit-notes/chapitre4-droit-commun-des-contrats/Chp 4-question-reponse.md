@@ -1089,3 +1089,155 @@ Non : l'exonération peut être totale ou partielle.
 180. Quels sont les trois caractères de la force majeure ?
 
 Extérieure, imprévisible lors de la conclusion du contrat et irrésistible.
+
+
+
+181. Quand l'exonération pour cause étrangère n'est-elle que partielle ?
+
+Quand la cause étrangère ne réunit pas tous les caractères de la force majeure (pour le fait d'un tiers : responsabilité in solidum).
+
+## 6. L'immutabilité du contrat et l'imprévision
+
+### 6.1 Le principe : l'immutabilité unilatérale
+
+182. Quel article fonde les principes d'immutabilité et d'irrévocabilité du contrat ?
+
+L'article 1193 : les contrats ne peuvent être modifiés ou révoqués que du consentement mutuel des parties.
+
+
+
+183. Une partie peut-elle imposer la modification du contrat parce qu'elle a mal apprécié son intérêt ?
+
+Non : c'est le principe d'immutabilité (seule une modification consensuelle est possible).
+
+
+
+184. Que décide l'arrêt Canal de Craponne (1876) ?
+
+Le juge ne peut pas réviser un contrat, même par équité et même si les circonstances ont changé (refus de l'imprévision, fondé sur la force obligatoire).
+
+
+
+### 6.2 L'exception : l'imprévision (art. 1195)
+
+185. Quelle est la différence entre lésion et imprévision ?
+
+La lésion est un déséquilibre existant dès la formation du contrat ; l'imprévision est un déséquilibre survenu en cours d'exécution à cause d'un événement imprévisible.
+
+
+
+186. Quelles sont les trois conditions de l'imprévision (art. 1195) ?
+
+Un changement de circonstances imprévisible lors de la conclusion ; une exécution devenue excessivement onéreuse pour le débiteur ; le débiteur n'avait pas accepté d'assumer ce risque.
+
+
+
+187. Qu'est-ce qui distingue l'imprévision de la force majeure ?
+
+En cas d'imprévision, l'exécution reste possible mais excessivement onéreuse ; en cas de force majeure, elle est impossible.
+
+
+
+188. La loi fixe-t-elle un seuil pour l'exécution « excessivement onéreuse » ?
+
+Non : le juge apprécie au cas par cas.
+
+
+
+189. Le débiteur peut-il cesser d'exécuter pendant la renégociation ?
+
+Non : il doit continuer à exécuter ses obligations pendant la renégociation.
+
+
+
+190. Que peuvent faire les parties en cas de refus ou d'échec de la renégociation ?
+
+Convenir de la résolution du contrat, ou demander d'un commun accord au juge de l'adapter.
+
+
+
+191. Que peut faire le juge à défaut d'accord dans un délai raisonnable ?
+
+À la demande d'une seule partie, réviser le contrat ou y mettre fin à la date et aux conditions qu'il fixe.
+
+
+
+192. Pourquoi le dispositif d'imprévision est-il incitatif pour le créancier ?
+
+S'il refuse de renégocier, il risque de subir une révision judiciaire définitive et potentiellement plus défavorable.
+
+
+
+## 7. L'irrévocabilité du contrat
+
+193. À quels contrats s'applique l'irrévocabilité ?
+
+Aux contrats à exécution successive à durée déterminée : on doit aller jusqu'au terme.
+
+
+
+194. Quelle est la sanction de la rupture anticipée unilatérale d'un CDD ?
+
+L'engagement de la responsabilité contractuelle de son auteur (l'employeur doit notamment les salaires jusqu'au terme).
+
+
+
+195. Que deviennent les contrats perpétuels ?
+
+Ils sont requalifiés en contrats à durée indéterminée, car on ne peut s'engager à vie.
+
+
+
+196. Comment met-on fin à un contrat à durée indéterminée ?
+
+Par une résiliation unilatérale possible à tout moment, sous réserve de respecter un délai de préavis.
+
+
+
+197. Qu'est-ce qu'un délai de préavis et qui le fixe ?
+
+Le délai entre la notification de la volonté de mettre fin au contrat et sa fin effective ; fixé par la loi, par le contrat ou, à défaut, délai raisonnable apprécié par le juge.
+
+
+
+198. Quelle est la conséquence du non-respect du préavis ?
+
+La résiliation reste efficace mais constitue un abus de résiliation : dommages et intérêts proportionnés au dommage causé.
+
+
+
+199. Quelle différence entre prorogation et renouvellement ?
+
+La prorogation prolonge le contrat initial (décidée avant l'expiration, art. 1213) ; le renouvellement fait naître un nouveau contrat de contenu identique, en principe à durée indéterminée (art. 1214).
+
+
+
+200. Qu'est-ce que la tacite reconduction ?
+
+La poursuite de l'exécution par les parties après le terme d'un contrat à durée déterminée ; elle produit les effets d'un renouvellement (art. 1215).
+
+
+
+## 8. L'effet relatif du contrat
+
+201. Que signifie l'effet relatif du contrat (art. 1199) ?
+
+Le contrat ne crée d'obligations qu'entre les parties : les tiers ne peuvent ni en exiger l'exécution ni être contraints de l'exécuter.
+
+
+
+202. Quelle est l'exception à l'effet relatif ? Donnez un exemple.
+
+La stipulation pour autrui, par exemple l'assurance-vie, dont le bénéficiaire tiers peut exiger le versement du capital.
+
+
+
+203. Que signifie l'opposabilité du contrat aux tiers ?
+
+Les tiers doivent tenir compte de la situation créée par le contrat ; s'ils l'ignorent sciemment, ils commettent une faute.
+
+
+
+204. Quelle responsabilité encourt le nouvel employeur qui embauche un salarié en connaissant sa clause de non-concurrence ?
+
+Une responsabilité délictuelle (extracontractuelle) envers l'ancien employeur.

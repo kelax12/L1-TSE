@@ -1,0 +1,603 @@
+<title>Carte mentale de droit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout : par onglet, 1) une carte compacte (nœud central + branches = titres et mots-clés, reliés par des courbes), 2) les fiches détaillées en une colonne de lecture (~760px) avec sommaire collant à gauche. */
+:root{
+  --bg:#F2F4F8; --board:#E7EBF2; --surface:#FFFFFF; --ink:#141B2D; --soft:#2E3850; --muted:#5D6880; --line:#D8DEE8; --dot:#C9D0DC;
+  --hub:#16203A; --hub-fg:#F3F6FC;
+  --warn:#A3221A; --warn-bg:#FCEDEB; --warn-line:#E9B3AD;
+  --key:#6E4500; --key-bg:#FFF5DB; --key-line:#EED28C;
+  --h1:#2459D6; --h2:#7A3FE0; --h3:#C2246B; --h4:#C93A1E; --h5:#AD6A00; --h6:#0E8A5F; --h7:#0B7F9C; --h8:#4A46D8; --h9:#5E8A0C;
+  --f-display:"Archivo", "Segoe UI", system-ui, sans-serif;
+  --f-body:"IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0E1320; --board:#121A2B; --surface:#172034; --ink:#E9EDF5; --soft:#C9D1E0; --muted:#9AA5BC; --line:#29344A; --dot:#2A3550;
+  --hub:#E6EAF3; --hub-fg:#10172A;
+  --warn:#FF9C92; --warn-bg:#2E1A1D; --warn-line:#6B3233;
+  --key:#FFD27A; --key-bg:#2C2614; --key-line:#6A5521;
+  --h1:#7AA2FF; --h2:#B596FF; --h3:#FF7FB3; --h4:#FF9475; --h5:#F4B740; --h6:#46D6A1; --h7:#45CBEA; --h8:#9693FF; --h9:#AAD653;
+  color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#0E1320; --board:#121A2B; --surface:#172034; --ink:#E9EDF5; --soft:#C9D1E0; --muted:#9AA5BC; --line:#29344A; --dot:#2A3550;
+  --hub:#E6EAF3; --hub-fg:#10172A;
+  --warn:#FF9C92; --warn-bg:#2E1A1D; --warn-line:#6B3233;
+  --key:#FFD27A; --key-bg:#2C2614; --key-line:#6A5521;
+  --h1:#7AA2FF; --h2:#B596FF; --h3:#FF7FB3; --h4:#FF9475; --h5:#F4B740; --h6:#46D6A1; --h7:#45CBEA; --h8:#9693FF; --h9:#AAD653;
+  color-scheme:dark }
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--soft);font-family:var(--f-body);font-size:15.5px;line-height:1.62}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1320px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+strong{color:var(--ink);font-weight:600}
+:focus-visible{outline:2px solid var(--h1);outline-offset:2px}
+
+/* en-tête */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{padding-block:12px 10px;display:flex;flex-direction:column;gap:10px}
+h1{font-family:var(--f-display);font-weight:800;font-size:1.3rem;letter-spacing:-.01em;margin:0;color:var(--ink);text-wrap:balance;line-height:1.2}
+h1 small{display:block;font-family:var(--f-mono);font-size:.66rem;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -4px;padding:0 4px 2px}
+nav.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;font:600 13.5px var(--f-display);color:var(--muted);background:transparent;border:1px solid transparent;border-radius:999px;padding:6px 14px;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink);background:var(--surface)}
+.tab[aria-selected="true"]{background:var(--hub);color:var(--hub-fg)}
+.tab .num{font-family:var(--f-mono);font-size:11px;opacity:.7;margin-right:6px}
+
+/* ---------- carte compacte ---------- */
+.board{margin-top:22px;background-color:var(--board);background-image:radial-gradient(var(--dot) 1px,transparent 1.2px);background-size:18px 18px;border-radius:18px;padding:28px 26px}
+.board-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.board-h span{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.map{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 250px minmax(0,1fr);gap:0 72px;align-items:center}
+.map svg.links{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.map svg.links path{fill:none;stroke-width:2.4;stroke-linecap:round}
+.mcol{display:flex;flex-direction:column;gap:12px;position:relative;z-index:1;min-width:0}
+.hub{position:relative;z-index:1;background:var(--hub);color:var(--hub-fg);border-radius:16px;padding:20px 20px 18px;box-shadow:0 14px 34px -18px rgba(10,20,40,.55)}
+.hub .eyebrow{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.hub h2{font-family:var(--f-display);font-weight:800;font-size:1.25rem;line-height:1.16;margin:6px 0 10px;text-wrap:balance}
+.hub p{margin:0;font-size:13.5px;line-height:1.5;opacity:.88}
+.hub .q{margin-top:12px;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--hub-fg) 22%,transparent);font-style:italic;font-size:13.5px;line-height:1.45}
+.node{--b:var(--h1);display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--surface);border:1.5px solid color-mix(in srgb,var(--b) 50%,var(--line));border-radius:12px;padding:10px 13px 11px;transition:transform .15s,box-shadow .15s}
+.node:hover{transform:translateY(-1px);box-shadow:0 8px 20px -14px color-mix(in srgb,var(--b) 80%,transparent)}
+.node .nt{display:flex;gap:8px;align-items:baseline}
+.node .tag{flex:0 0 auto;font-family:var(--f-mono);font-size:10.5px;font-weight:500;color:var(--surface);background:var(--b);border-radius:5px;padding:1px 6px}
+.node b{font-family:var(--f-display);font-weight:700;font-size:14.5px;line-height:1.25;color:var(--ink)}
+.node .kw{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
+.node .kw span{font-size:12px;line-height:1.35;color:var(--b);background:color-mix(in srgb,var(--b) 10%,var(--surface));border-radius:999px;padding:2px 8px}
+
+/* ---------- fiches ---------- */
+.reader{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;margin-top:36px;align-items:start}
+.toc{position:sticky;top:132px;display:flex;flex-direction:column;gap:2px;font-size:13.5px}
+.toc .tt{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.toc a{--b:var(--h1);display:flex;gap:9px;align-items:baseline;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:8px;line-height:1.3}
+.toc a::before{content:"";flex:0 0 8px;height:8px;border-radius:50%;background:var(--b);transform:translateY(-1px)}
+.toc a:hover{color:var(--ink);background:var(--surface)}
+.toc a.on{color:var(--ink);background:var(--surface);font-weight:600}
+.sheets{display:flex;flex-direction:column;gap:28px;max-width:780px;min-width:0}
+.sheet{--b:var(--h1);background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 26px 24px;scroll-margin-top:140px;min-width:0}
+.sh{display:flex;gap:12px;align-items:flex-start;padding-bottom:14px;margin-bottom:6px;border-bottom:2px solid color-mix(in srgb,var(--b) 30%,var(--line))}
+.sh .tag{flex:0 0 auto;font-family:var(--f-mono);font-size:12px;font-weight:500;color:var(--surface);background:var(--b);border-radius:6px;padding:3px 8px;margin-top:3px}
+.sh h3{margin:0;font-family:var(--f-display);font-weight:800;font-size:1.32rem;line-height:1.22;color:var(--ink);text-wrap:balance}
+.sheet .open{display:inline-flex;margin-top:16px;font:600 13.5px var(--f-display);color:var(--b);background:color-mix(in srgb,var(--b) 10%,var(--surface));border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+
+/* arbre de lecture */
+.tree,.tree ul,.tree ol{list-style:none;margin:0;padding:0}
+.tree>li{padding:12px 0;border-top:1px solid var(--line)}
+.tree>li:first-child{border-top:0}
+.tree ul,.tree ol{margin:6px 0 0 3px;padding-left:16px;border-left:2px solid color-mix(in srgb,var(--b) 28%,transparent)}
+.tree ul>li,.tree ol>li{margin:7px 0}
+.tree ol{counter-reset:st}
+.tree ol>li{counter-increment:st;position:relative;padding-left:32px}
+.tree ol>li::before{content:counter(st);position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--b);color:var(--surface);font:600 12px/22px var(--f-mono);text-align:center}
+.n{margin:0}
+.n em{font-style:italic}
+.au{display:inline-block;font-size:12.5px;line-height:1.4;font-weight:500;color:var(--muted);background:color-mix(in srgb,var(--line) 55%,var(--surface));border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px}
+
+/* encadrés */
+.co{border-radius:10px;padding:10px 14px 11px;margin:4px 0;border:1px solid}
+.co>.lbl{display:block;font-family:var(--f-mono);font-size:10.5px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;margin-bottom:3px}
+.co.key{background:var(--key-bg);border-color:var(--key-line)}
+.co.key>.lbl{color:var(--key)}
+.co.warn{background:var(--warn-bg);border-color:var(--warn-line)}
+.co.warn>.lbl{color:var(--warn)}
+.co.ex{background:color-mix(in srgb,var(--b) 6%,var(--surface));border-color:color-mix(in srgb,var(--b) 22%,var(--line))}
+.co.ex>.lbl{color:var(--b)}
+.co ul,.co ol{border-left-color:color-mix(in srgb,currentColor 18%,transparent)}
+.co .co{margin:6px 0}
+
+/* schémas */
+.flow{display:flex;flex-direction:column;gap:8px;margin:4px 0;padding:12px;border-radius:10px;background:color-mix(in srgb,var(--b) 5%,var(--surface));border:1px dashed color-mix(in srgb,var(--b) 40%,var(--line));overflow-x:auto}
+.frow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.frow .fl{flex:0 0 100%;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fbox{background:var(--surface);border:1.5px solid color-mix(in srgb,var(--b) 45%,var(--line));border-radius:8px;padding:4px 10px;font-size:14px;line-height:1.4;color:var(--ink)}
+.farr{color:var(--b);font-weight:700}
+.fneq{color:var(--warn);font-weight:700;font-size:17px}
+.fv{display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.fv .fbox{max-width:100%}
+.fstep{display:flex;align-items:center;gap:10px;padding:5px 0 5px 14px;margin-left:14px;border-left:2px solid var(--b);font-size:13.5px;color:var(--muted);line-height:1.35}
+.fstep b{color:var(--b);font-size:16px}
+
+/* légende */
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:18px;color:var(--muted);font-size:13px}
+.legend .co{display:inline-block;padding:1px 8px;margin:0}
+.legend .co .lbl{margin:0}
+
+/* auteurs */
+.afilter{margin-top:22px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:14px}
+.afilter input{font:15px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:8px 12px;width:min(360px,100%)}
+.authors{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:18px}
+.acard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0}
+.acard h3{font-family:var(--f-display);font-weight:700;font-size:1.1rem;margin:0;color:var(--ink)}
+.acard .w{font-size:13px;font-style:italic;color:var(--muted);margin:3px 0 10px}
+.acard ul{margin:0;padding:0;list-style:none}
+.acard li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.45}
+.acard li:first-child{border-top:0}
+.acard .pt{flex:0 0 auto;font-family:var(--f-mono);font-size:11px;color:var(--muted);background:var(--bg);border-radius:5px;padding:1px 6px;height:fit-content}
+
+@media (max-width:1100px){
+  .map{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+  .map svg.links{display:none}
+  .hub{grid-column:1/-1;order:-1;margin-bottom:6px}
+  .reader{grid-template-columns:minmax(0,1fr)}
+  .toc{display:none}
+  .sheets{max-width:none}
+}
+@media (max-width:680px){
+  body{font-size:15px}
+  .map{grid-template-columns:minmax(0,1fr)}
+  .board{padding:16px 12px;border-radius:14px}
+  .sheet{padding:18px 16px 20px}
+  .sh h3{font-size:1.15rem}
+  .acard li{flex-direction:column;gap:2px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.node{transition:none}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <h1><small>L1 TSE · Introduction au droit · Chapitres 1 à 5</small>Le droit : définition, sources, contrats</h1>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Cartes du chapitre"></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="legend" aria-label="Légende">
+    <span><strong>Gras</strong> : notion à connaître</span>
+    <span><span class="au" style="margin:0">Arrêt · date</span> : référence à citer</span>
+    <span class="co key"><span class="lbl">À retenir</span></span>
+    <span class="co warn"><span class="lbl">Piège</span></span>
+    <span class="co ex" style="--b:var(--h1)"><span class="lbl">Exemple</span></span>
+    <span>Clique sur une branche de la carte pour lire sa fiche.</span>
+  </div>
+  <div id="view"></div>
+</main>
+
+<script>
+/* ---------- helpers de contenu ---------- */
+const P  = (t, ...c) => ({k:'',    t, c});
+const EX = (t, ...c) => ({k:'ex',  t, c});
+const W  = (t, ...c) => ({k:'warn',t, c});
+const R  = (t, ...c) => ({k:'key', t, c});
+const OL = (t, ...c) => ({k:'',    t, c, ol:true});
+const F  = (t)       => ({k:'flow',t, c:[]});
+
+/* ============ VUE D'ENSEMBLE ============ */
+const VUE = {
+  id:'vue', tab:'Vue d’ensemble', num:'★',
+  hub:{eyebrow:'Introduction au droit', title:'Le droit : définition, sources, contrats', p:'Du sens du droit (justice, utilité) à ses caractères et ses sources, puis à son outil central : le contrat, privé et administratif.', q:'Qu’est-ce qui rend une règle obligatoire, et comment s’applique-t-elle aux échanges ?'},
+  left:[
+    {tag:'1', title:'La finalité du droit', go:'c1', items:[
+      R(`Deux discours : la **justice** (Aristote, droit naturel) puis l’**utilité** (positivisme, droits de l’homme, économie).`),
+      P(`**Légalité ≠ légitimité** : une loi injuste n’appelle pas l’obéissance (Saint Augustin).`),
+      P(`Justice **générale** / **particulière** (distributive, commutative).`),
+      P(`**Kelsen** : pyramide des normes ; écoles de **Chicago** et de **Toulouse**.`),
+    ]},
+    {tag:'2', title:'Les caractères de la règle de droit', go:'c2', items:[
+      P(`Droit **objectif** / droit **subjectif**.`),
+      P(`Droit ≠ morale, ≠ religion (coïncidence, opposition…).`),
+      R(`Règle **générale**, **permanente**, **coercitive** (obligatoire + sanctionnée).`),
+    ]},
+    {tag:'3', title:'Les sources officielles du droit', go:'c3', items:[
+      F(`Constitution → loi → règlement → actes inférieurs`),
+      P(`**Bloc de constitutionnalité** (CC 1971), art. **34/37**, **QPC**, conventionnalité.`),
+      P(`**Traités** (ratification, applicabilité directe) et **droit de l’UE** (primaire / dérivé).`),
+    ]},
+  ],
+  right:[
+    {tag:'4', title:'Le droit commun des contrats', go:'c4', items:[
+      F(`Formation → Validité → Déséquilibre → Force obligatoire → Responsabilité → Imprévision et extinction`),
+      P(`Offre / acceptation, **vices du consentement**, nullité relative / absolue.`),
+      P(`Sanctions de l’**inexécution** (art. 1217), **imprévision** (art. 1195), **effet relatif** (art. 1199).`),
+    ]},
+    {tag:'5', title:'Les contrats administratifs d’affaires', go:'c5', items:[
+      P(`Contrat administratif : **inégalité** des parties (intérêt général).`),
+      P(`Identification **légale** (art. L6 CCP) ou **jurisprudentielle** (organique + matériel).`),
+      P(`Commande publique : **principes** (L3 CCP), **marchés publics**, **marchés de partenariat**, **concessions**.`),
+    ]},
+    {tag:'✓', title:'Réflexes de méthode', items:[
+      P(`Toujours chercher le **principe**, puis les **exceptions** (et les exceptions aux exceptions).`),
+      P(`Citer l’**article** ou l’**arrêt** (nom + date) qui fonde la règle.`),
+      P(`En cas pratique : **qualifier** d’abord (type de contrat, de nullité, de clause), puis appliquer le régime.`),
+      W(`Chaque mot compte : « contrat de partenariat » est faux aujourd’hui, « acheteur » ≠ « autorité concédante ».`),
+    ]},
+  ]
+};
+
+/* ============ CHAPITRE 1 ============ */
+const C1 = {
+  id:'c1', tab:'Finalité du droit', num:'1',
+  hub:{eyebrow:'Première partie · Chapitre 1', title:'La finalité du droit', p:'Quelle est la source qui rend le droit obligatoire : la justice ou l’utilité ?', q:'Une loi peut-elle être légale sans être légitime ?'},
+  left:[
+    {tag:'Intro', title:'Droit, justice, légalité', items:[
+      P(`**Droit** : ensemble des règles de conduite d’une société ; « l’art du bon et du juste » (*ibi societas, ibi jus*).`),
+      P(`**Justice** : rendre à chacun le sien, rétablir l’équilibre (la balance).`),
+      P(`Règles justes d’instinct (ne pas tuer), **conventions** neutres (rouler à droite), règles d’apparence injuste mais utiles (**prescription**).`),
+      R(`**Légalité** (règle régulièrement adoptée) ≠ **légitimité** (vise réellement le juste). Loi injuste : pas une vraie loi (Saint Augustin).`),
+    ]},
+    {tag:'S1 §1', title:'Les divisions de la justice (Aristote)', items:[
+      P(`**A. Justice générale** : moralité au sens large, vertu universelle (individu et législateur).`),
+      P(`**B. Justice particulière** : biens et échanges ; besoin d’un tiers désintéressé (*dikastès*, le juge). Le droit vise l’avoir, jamais l’être.`,
+        P(`**1. Distributive** : individu / société, proportion **géométrique** (impôt proportionnel, allocations familiales).`),
+        P(`**2. Commutative** : entre particuliers, égalité **arithmétique** stricte (vente, contrat ; vol, accident à réparer).`)),
+    ]},
+    {tag:'S1 §2', title:'Le contenu de la justice', items:[
+      P(`« La volonté perpétuelle et constante d’attribuer à chacun son dû » (définition romaine).`),
+      P(`**A. Droit naturel** : dû par la nature des choses (réputation) ; **Antigone** ; droit naturel moderne fondé sur la **raison** (Grotius).`),
+      P(`**B. Droit positif** : posé par la société, complète le droit naturel sans le contredire (majorité à 18 ans).`),
+    ]},
+  ],
+  right:[
+    {tag:'S2 §1', title:'Le positivisme', items:[
+      P(`Depuis la Révolution, le droit est un **outil** détaché de la justice.`),
+      P(`**A. Positivisme sociologique** (Durkheim, Duguit) : reflet du fait social ; risque de relativisme.`),
+      P(`**B. Positivisme étatique** (Kelsen) : obligatoire car émane de l’État ; **pyramide des normes** ; norme fondamentale hypothétique.`),
+    ]},
+    {tag:'S2 §2', title:'Les droits de l’homme', items:[
+      P(`**Contrat social** (Hobbes).`),
+      OL(`Trois générations :`, P(`droits **contre** l’État (liberté, sûreté, propriété)`), P(`droits **à** l’État (éducation, santé : État-providence)`), P(`droits **fondamentaux** (dignité, environnement) : risque de banalisation`)),
+    ]},
+    {tag:'S2 §3', title:'La pensée économique du droit', items:[
+      P(`**École autrichienne** (Hayek) : ordre spontané, limiter l’État.`),
+      P(`**École de Chicago** (Posner) : prix explicites et coûts implicites, rationalité.`),
+      P(`**École de Toulouse** (Laffont, Tirole) : le contrat contre l’**asymétrie d’information** ; méfiance envers la valeur fixée a posteriori par le juge.`),
+    ]},
+  ]
+};
+
+/* ============ CHAPITRE 2 ============ */
+const C2 = {
+  id:'c2', tab:'Caractères de la règle', num:'2',
+  hub:{eyebrow:'Chapitre 2', title:'Les caractères de la règle de droit', p:'Ce qui distingue la règle de droit des autres règles sociales, et ce qui la caractérise.', q:'Générale, permanente, coercitive : que reste-t-il d’une loi sans sanction ?'},
+  left:[
+    {tag:'Intro', title:'Droit objectif et droit subjectif', items:[
+      P(`**Droit objectif** : l’ensemble des règles. **Droit subjectif** : prérogatives d’un individu, mises en œuvre par l’**action en justice** (art. 30-31 CPC).`),
+    ]},
+    {tag:'S1 §1', title:'Droit et morale', items:[
+      P(`4 critères (source, sanction, contenu, finalité), tous relatifs.`),
+      P(`**Coïncidence** : abus de droit, bonnes mœurs (art. 6), bonne foi (art. 1104), obligation naturelle (art. 1100).`),
+      P(`**Moralisation** : loi Pleven 1972. **Indifférence** : règles techniques.`),
+      P(`**Opposition** : usucapion (30 ans), avortement, euthanasie.`),
+    ]},
+    {tag:'S1 §2', title:'Droit et religion', items:[
+      P(`Droit français **non religieux** : christianisme sans droit social propre (≠ fiqh) ; loi de **1905** (laïcité).`),
+      EX(`Conflits : locataire juif et digicode (Cass. 2002), neutralité religieuse en entreprise (CJUE).`),
+    ]},
+  ],
+  right:[
+    {tag:'S2 §1–2', title:'Générale et permanente', items:[
+      P(`**Générale** : impersonnelle (« quiconque ») ≠ décision de justice (chose jugée).`),
+      P(`**Permanente** : jusqu’à abrogation ; **pas de désuétude**. Exceptions : lois expérimentales, lois bioéthiques (réexamen ≤ 7 ans).`),
+    ]},
+    {tag:'S2 §3', title:'Coercitive', items:[
+      P(`**A. Obligatoire** : impérative (ordre public) vs **supplétive** ; **soft law**.`),
+      OL(`**B. Sanction** :`, P(`exécution forcée`), P(`réparation (dommages-intérêts, nullité)`), P(`punition (contraventions, délits, crimes ; peines privées)`)),
+      W(`**Lois non normatives** censurées (CC, 21 avril 2005), contrairement aux lois mémorielles.`),
+    ]},
+  ]
+};
+
+/* ============ CHAPITRE 3 ============ */
+const C3 = {
+  id:'c3', tab:'Sources officielles', num:'3',
+  hub:{eyebrow:'Deuxième partie · Chapitre 1', title:'Les sources officielles du droit', p:'Section 1 : la pluralité des sources, internes puis internationales.', q:'Qui fait le droit, et quelle norme l’emporte ?'},
+  left:[
+    {tag:'§1 A', title:'La Constitution', items:[
+      P(`**1. Contenu** : Constitution du **4 octobre 1958**, régime semi-présidentiel, art. 34/37 ; ~80 articles, 25 révisions.`),
+      P(`**2. Évolution** : CC **16 juillet 1971** (Liberté d’association) → **bloc de constitutionnalité** : Constitution + préambules + DDHC + **PFRLR** + **objectifs de valeur constitutionnelle**.`),
+      W(`Critiques : pouvoir de 9 juges non élus ; **fondamentalisation** des droits (ex. principe de fraternité).`),
+    ]},
+    {tag:'§1 B', title:'La loi', items:[
+      P(`**1. Définition** : acte du Parlement ; 4 catégories : ordinaire, constitutionnelle (art. 89), organique, référendaire (art. 11).`),
+      P(`**2. Domaine** : art. **34** (liste limitative) ; le reste au règlement (art. **37**).`),
+      P(`**3. Crise** : inflation (~11 000 lois) ; contrôles a priori, **QPC** (2008), **conventionnalité** (le juge écarte la loi).`),
+    ]},
+    {tag:'§1 C–D', title:'Le règlement et les actes inférieurs', items:[
+      P(`**Décrets** (PR, PM), **arrêtés** (ministre, préfet, maire) ; règlements **autonomes** / **d’application**.`),
+      P(`Contrôle de légalité par le juge administratif.`),
+      P(`**Petites sources** : circulaires, réponses ministérielles, actes des **AAI** (ARCOM…).`),
+    ]},
+  ],
+  right:[
+    {tag:'§2 A', title:'Les traités internationaux', items:[
+      F(`Négociation → Signature → Ratification`),
+      P(`Ratification par le président, sauf commerce/paix (loi, art. 53) ; contrôle du CC (art. 54).`),
+      P(`**Applicabilité directe**, sauf obligations entre États seulement (CIDE 1989 : revirement 2005).`),
+    ]},
+    {tag:'§2 B', title:'Le droit de l’Union européenne', items:[
+      P(`**1. Primaire** : traités (Rome 1957 → Lisbonne 2007).`),
+      P(`**2. Dérivé** : **règlement** (applicable directement, ex. RGPD) ; **directive** (transposition nécessaire, ~80 % de l’activité législative).`),
+    ]},
+  ]
+};
+
+/* ============ CHAPITRE 4 ============ */
+const C4 = {
+  id:'c4', tab:'Droit commun des contrats', num:'4',
+  hub:{eyebrow:'Chapitre 4', title:'Le droit commun des contrats', p:'Règles applicables à tous les contrats (art. 1101 s. C. civ.), réformées en 2016 (ratification 2018).', q:'Le contrat tient lieu de loi : jusqu’où ?'},
+  left:[
+    {tag:'1', title:'La formation du contrat', items:[
+      P(`**Contrat** : accord de volontés créant, modifiant, transmettant ou éteignant des obligations ; **liberté contractuelle** (art. 1102).`),
+      P(`**Consensualisme** ; exceptions : contrats **solennels**, **réels**.`),
+      P(`**Offre** : extériorisée, précise, ferme ; rétractation (art. 1115-1116).`),
+      P(`**Acceptation** : le silence ne vaut pas acceptation (art. 1120) ; théorie de la **réception** (art. 1121).`),
+      P(`Pourparlers : rupture libre sauf abus.`),
+    ]},
+    {tag:'2', title:'Les conditions de validité', items:[
+      P(`Consentement, capacité, contenu **licite** et **certain** (art. 1128).`),
+      P(`**Erreur** (qualités essentielles, pas la valeur), **dol** (art. 1137), **réticence dolosive** (*Baldus* 2000), **violence** dont économique (art. 1143, *Bordas*).`),
+      R(`Nullité **relative** (consentement, capacité, contenu certain) / **absolue** (licéité).`),
+      P(`Prix unilatéral : contrat-cadre (art. 1164), prestation de service (art. 1165).`),
+    ]},
+    {tag:'3', title:'Le contrat déséquilibré', items:[
+      P(`**Lésion** : pas de nullité, sauf vente d’immeuble (> 7/12) et incapables.`),
+      P(`**Clauses abusives** : consommation (listes noire/grise), adhésion (art. 1171), obligation essentielle (art. 1170, *Chronopost*) → **réputées non écrites**.`),
+    ]},
+    {tag:'4', title:'La force obligatoire et l’inexécution', items:[
+      P(`Art. **1103** (loi des parties), **1104** (bonne foi).`),
+      OL(`Sanctions (art. 1217) :`, P(`exception d’inexécution (art. 1219-1220)`), P(`exécution forcée en nature (sauf disproportion)`), P(`réduction du prix (art. 1223)`), P(`résolution`), P(`dommages et intérêts`)),
+      P(`**Mise en demeure** préalable.`),
+    ]},
+  ],
+  right:[
+    {tag:'5', title:'La responsabilité contractuelle', items:[
+      P(`**Faute + dommage + lien de causalité** ; 5 ans (10 ans corporel).`),
+      P(`Obligation de **moyens** / de **résultat** (télésiège, toboggan).`),
+      P(`Dommage **prévisible** ; causalité adéquate.`),
+      P(`Cause étrangère : faute de la victime, fait d’un tiers (*in solidum*), **force majeure**.`),
+    ]},
+    {tag:'6', title:'Immutabilité et imprévision', items:[
+      P(`Art. **1193** ; **Canal de Craponne** (1876) : pas de révision judiciaire.`),
+      OL(`**Imprévision (art. 1195)** :`, P(`changement imprévisible`), P(`exécution excessivement onéreuse`), P(`risque non accepté`)),
+      F(`Renégociation → accord ou juge d’un commun accord → révision ou fin par le juge`),
+      W(`Imprévision (exécution onéreuse) ≠ force majeure (exécution impossible) ≠ lésion (formation).`),
+    ]},
+    {tag:'7–8', title:'Irrévocabilité et effet relatif', items:[
+      P(`CDD : jusqu’au terme ; CDI : résiliation avec **préavis**, sauf abus.`),
+      P(`**Prorogation** (art. 1213) ≠ **renouvellement** (art. 1214) ; tacite reconduction (art. 1215).`),
+      P(`**Effet relatif** (art. 1199) ; exception : **stipulation pour autrui** ; **opposabilité** aux tiers.`),
+    ]},
+  ]
+};
+
+/* ============ CHAPITRE 5 ============ */
+const C5 = {
+  id:'c5', tab:'Contrats administratifs d’affaires', num:'5',
+  hub:{eyebrow:'Droit public · Mme Sourzat', title:'Les contrats administratifs d’affaires : instruments de la vie économique', p:'Le contrat au cœur de l’action publique et de la commande publique (10-11 % du PIB, ~200 Md€/an).', q:'Comment qualifier un contrat administratif, et quel contrat de la commande publique choisir ?'},
+  left:[
+    {tag:'Intro', title:'Propos introductifs', items:[
+      P(`**§1** Le contrat s’impose face à l’acte unilatéral (crise de l’État-providence, années 70).`),
+      P(`**§2** Droit public des affaires = relations administration / opérateurs ; l’État **collaborateur**.`),
+      F(`Directives 2014/23-24-25 → Ordonnances 2015 et 2016 → CCP (1er avril 2019)`),
+      P(`**§3** Bilan décevant (Commission 2025) → projet de **règlement** (9 sept. 2026, pas avant 2028).`),
+      P(`**§4** Verdissement : loi **Climat et résilience** (dispositions au 22 août 2026).`),
+    ]},
+    {tag:'P1 I', title:'Origines du contrat administratif', items:[
+      P(`**TC 1873 Blanco** (service public) ; imprévision (**CE 1916**, Gaz de Bordeaux).`),
+      R(`Parties sur un **pied d’inégalité** : l’intérêt général prime.`),
+      P(`Théorie en voie d’extinction ? Contrats spéciaux, emprunts au privé, droit de l’UE, financeurs → contrats « **complets** ».`),
+    ]},
+    {tag:'P1 II', title:'Identification légale', items:[
+      R(`Marché public, marché de partenariat, concession + **personne morale de droit public** = contrat administratif (**art. L6 CCP**).`),
+    ]},
+    {tag:'P1 III', title:'Identification jurisprudentielle', items:[
+      P(`**Organique** (personne publique partie) **ET** un critère **matériel**.`),
+      P(`Exceptions organiques : personne privée **transparente** (Boulogne-Billancourt 2007), **mandat** (SEMERU 1975), **accessoire** (TC 2015 ERDF).`),
+      P(`Matériels **alternatifs** : service public (Thérond…) ou travaux publics ; **clause révélant un régime de droit public** (TC 2014) ; régime exorbitant (Rivière du Sant 1973).`),
+    ]},
+  ],
+  right:[
+    {tag:'P2 C1', title:'La commande publique et ses principes', items:[
+      P(`Conception **extensive** ; contrats (art. L2) : **marchés publics** et **concessions**.`),
+      P(`**Art. L3 CCP** : égalité de traitement, liberté d’accès, transparence + efficacité / deniers publics ; valeur constitutionnelle (CC 2003).`),
+      P(`Favoritisme : art. 432-14 C. pén. ; **référé précontractuel / contractuel**.`),
+    ]},
+    {tag:'P2 C2 I', title:'Les marchés publics', items:[
+      P(`Contrat · **acheteur** (pouvoir adjudicateur / entité adjudicatrice) · **opérateur économique** · besoin · objet · **prix**.`),
+      P(`Objets : fourniture, service, travaux (**influence déterminante**), mixte.`),
+      W(`**Allotissement** obligatoire ; **saucissonnage** interdit.`),
+    ]},
+    {tag:'P2 C2 II', title:'Les marchés de partenariat', items:[
+      P(`Ex-**contrat de partenariat** (2004, PFI) : critiqué (Sénat 2014, Cour des comptes 2015).`),
+      P(`Depuis 2016 : **marché public** ; mission globale, paiement échelonné, bilan plus favorable, évaluation préalable.`),
+    ]},
+    {tag:'P2 C2 III', title:'Les contrats de concession', items:[
+      P(`Concession = catégorie générale ; **DSP** = sous-catégorie locale.`),
+      R(`Critère décisif : **risque d’exploitation** réel, apprécié **qualitativement** (art. L1121-1).`),
+      P(`Rémunération sur les **usagers** ; aide possible hors conditions normales (indemnité d’imprévision).`),
+    ]},
+  ]
+};
+
+/* ============ ARRÊTS & TEXTES ============ */
+const AUTHORS = [
+  ['Penseurs (chapitre 1)','',[['Aristote : justice générale / particulière','1'],['Saint Augustin : la loi injuste n’est pas une loi','1'],['Grotius : droit naturel moderne','1'],['Kelsen : pyramide des normes','1'],['Durkheim, Duguit : positivisme sociologique','1'],['Hobbes : contrat social','1'],['Hayek, Posner, Laffont, Tirole','1']]],
+  ['Conseil constitutionnel','',[['16 juillet 1971, Liberté d’association : bloc de constitutionnalité','3'],['26 juin 2003 : valeur constitutionnelle des principes de la commande publique','5'],['21 avril 2005 : censure des lois non normatives','2']]],
+  ['Code civil (contrats)','',[['Art. 1102 liberté contractuelle · 1103 force obligatoire · 1104 bonne foi','4'],['Art. 1128 conditions de validité · 1137 dol · 1143 violence économique','4'],['Art. 1170 et 1171 clauses abusives','4'],['Art. 1193 immutabilité · 1195 imprévision · 1199 effet relatif','4'],['Art. 1217 sanctions de l’inexécution · 1219 exception d’inexécution','4']]],
+  ['Jurisprudence civile','',[['Canal de Craponne (1876) : pas de révision pour imprévision','4'],['Baldus (2000) : pas de réticence dolosive sur la valeur','4'],['Chronopost : clause privant l’obligation essentielle','4'],['Bordas : violence économique','4']]],
+  ['Tribunal des conflits','',[['8 février 1873, Blanco : critère du service public','5'],['7 juillet 1975, Commune d’Agde : mandat','5'],['18 décembre 2000, Préfet : modalité d’exécution du service public','5'],['13 octobre 2014 : clause révélant un régime de droit public','5'],['18 mai 2015, M. et Mme J. c/ ERDF : accessoire','5']]],
+  ['Conseil d’État','',[['4 mars 1910, Thérond : exécution du service public','5'],['31 juillet 1912, Granits porphyroïdes des Vosges : clause','5'],['30 mars 1916, Gaz de Bordeaux : imprévision','5'],['20 octobre 1950, Stein : clause exorbitante','5'],['4 juin 1954, Affortit et Vingtain : participation','5'],['19 janvier 1973, Rivière du Sant : régime exorbitant','5'],['30 mai 1975, SEMERU : mandat','5'],['21 mars 2007, Commune de Boulogne-Billancourt : transparence','5'],['7 août 2008, SA de gestion des eaux de Paris : travaux publics','5']]],
+  ['Droit européen','',[['CJCE 25 avril 1996, Commission c/ Belgique : transparence','5'],['CJCE 7 décembre 2000, Telaustria : non-discrimination','5'],['Directives 2014/23, 2014/24, 2014/25','5']]],
+  ['Code de la commande publique','',[['Art. L2 contrats de la commande publique · L3 principes · L3-1 développement durable','5'],['Art. L6 qualification légale de contrat administratif','5'],['Art. L1111-1 à L1111-5 marchés publics · L1112-1 marché de partenariat','5'],['Art. L1121-1 concession · L1220-1 opérateur économique','5']]],
+];
+
+const KW = {
+  'vue': [['justice','utilité','Kelsen'], ['générale','permanente','coercitive'], ['Constitution','loi','traités','UE'], ['formation','validité','inexécution','imprévision'], ['identification','principes','marchés','concessions'], ['principe / exceptions','qualifier']],
+  'c1': [['légalité ≠ légitimité','prescription'], ['distributive','commutative','dikastès'], ['droit naturel','Antigone','droit positif'], ['sociologique','étatique','pyramide'], ['3 générations','Hobbes'], ['Hayek','Chicago','Toulouse']],
+  'c2': [['objectif','subjectif'], ['coïncidence','opposition','loi Pleven'], ['laïcité','1905'], ['impersonnelle','pas de désuétude'], ['impérative / supplétive','sanction','soft law']],
+  'c3': [['1958','bloc 1971','PFRLR'], ['4 catégories','art. 34','QPC'], ['décrets','arrêtés','AAI'], ['ratification','applicabilité directe'], ['primaire','règlement','directive']],
+  'c4': [['offre','acceptation','consensualisme'], ['vices','nullité relative / absolue'], ['lésion','clauses abusives'], ['art. 1217','exception d’inexécution','résolution'], ['moyens / résultat','force majeure'], ['art. 1195','Craponne'], ['préavis','stipulation pour autrui']],
+  'c5': [['CCP 2019','directives 2014','verdissement'], ['Blanco','inégalité'], ['art. L6'], ['organique','matériel','TC 2014'], ['L3 CCP','référés'], ['acheteur','allotissement'], ['mission globale','bilan favorable'], ['risque d’exploitation','DSP']],
+};
+
+const MAPS = [VUE, C1, C2, C3, C4, C5];
+const TABS = [...MAPS.map(m => ({id:m.id, num:m.num, label:m.tab})), {id:'auteurs', num:'@', label:'Arrêts & textes'}];
+const COLORS = ['--h1','--h2','--h3','--h4','--h5','--h6','--h7','--h8','--h9'];
+const LBL = {ex:'Exemple', warn:'Piège', key:'À retenir'};
+
+/* ---------- rendu du texte ---------- */
+const esc = s => s.replace(/&(?!\w+;)/g,'&amp;');
+function fmt(t){
+  return esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[\s(«])\*(?!\s)(.+?)\*(?=[\s).,;:»]|$)/g,'$1<em>$2</em>');
+}
+function renderFlow(text){
+  let lines = text.split('\n').map(l => l.trim()).filter(Boolean);
+  if (lines.some(l => /^[↓↕]/.test(l))){
+    return '<div class="flow fv">' + lines.map(l => /^[↓↕]/.test(l)
+      ? `<div class="fstep"><b>${l[0]}</b><span>${fmt(l.slice(1).trim())}</span></div>`
+      : `<div class="fbox">${fmt(l)}</div>`).join('') + '</div>';
+  }
+  const merged = [];
+  lines.forEach(l => { if (l.startsWith('→') && merged.length) merged[merged.length-1] += ' ' + l; else merged.push(l); });
+  return '<div class="flow">' + merged.map(l => {
+    let label = '';
+    const m = l.match(/^([^:→≠]{2,28}) : (.*)$/);
+    if (m && /[→≠]/.test(m[2])){ label = `<span class="fl">${m[1]}</span>`; l = m[2]; }
+    const parts = l.split(/\s*([→≠])\s*/).filter(p => p !== '');
+    return `<div class="frow">${label}` + parts.map(p => p === '→' ? '<span class="farr">→</span>' : p === '≠' ? '<span class="fneq">≠</span>' : `<span class="fbox">${fmt(p)}</span>`).join('') + '</div>';
+  }).join('') + '</div>';
+}
+function renderList(items, ordered, cls){
+  const tag = ordered ? 'ol' : 'ul';
+  return `<${tag}${cls ? ` class="${cls}"` : ''}>` + items.map(renderItem).join('') + `</${tag}>`;
+}
+function renderItem(it){
+  if (typeof it === 'string') it = P(it);
+  if (it.k === 'flow') return `<li>${renderFlow(it.t)}</li>`;
+  const kids = it.c && it.c.length ? renderList(it.c, it.ol) : '';
+  if (LBL[it.k]) return `<li><div class="co ${it.k}"><span class="lbl">${LBL[it.k]}</span>${it.t ? `<div class="n">${fmt(it.t)}</div>` : ''}${kids}</div></li>`;
+  return `<li>${it.t ? `<div class="n">${fmt(it.t)}</div>` : ''}${kids}</li>`;
+}
+
+/* ---------- carte + fiches ---------- */
+function branchesOf(m){ return [...m.left.map(b => ({...b, side:'l'})), ...m.right.map(b => ({...b, side:'r'}))].map((b, i) => ({...b, i, color:COLORS[i % COLORS.length], kw:(KW[m.id] || [])[i] || [], sid:`${m.id}-b${i}`})); }
+function renderNode(b){
+  return `<button class="node" type="button" data-target="${b.sid}" data-color="${b.color}" style="--b:var(${b.color})">
+    <span class="nt"><span class="tag">${b.tag}</span><b>${b.title}</b></span>
+    <span class="kw">${b.kw.map(k => `<span>${k}</span>`).join('')}</span></button>`;
+}
+function renderSheet(b){
+  const go = b.go ? `<button class="open" type="button" data-go="${b.go}">Ouvrir la carte de cette partie →</button>` : '';
+  return `<section class="sheet" id="${b.sid}" style="--b:var(${b.color})">
+    <div class="sh"><span class="tag">${b.tag}</span><h3>${b.title}</h3></div>
+    ${renderList(b.items, false, 'tree')}${go}</section>`;
+}
+function renderMap(m){
+  const bs = branchesOf(m);
+  const L = bs.filter(b => b.side === 'l'), R2 = bs.filter(b => b.side === 'r');
+  return `<section class="board" aria-label="Carte mentale">
+      <div class="board-h"><span>Carte · ${bs.length} branches</span><span>Clique pour lire la fiche</span></div>
+      <div class="map" id="map">
+        <svg class="links" aria-hidden="true"></svg>
+        <div class="mcol col-left">${L.map(renderNode).join('')}</div>
+        <div class="hub"><div class="eyebrow">${m.hub.eyebrow}</div><h2>${m.hub.title}</h2><p>${m.hub.p}</p><div class="q">${m.hub.q}</div></div>
+        <div class="mcol col-right">${R2.map(renderNode).join('')}</div>
+      </div>
+    </section>
+    <div class="reader">
+      <nav class="toc" aria-label="Sommaire"><div class="tt">Fiches</div>${bs.map(b => `<a href="#${b.sid}" data-target="${b.sid}" style="--b:var(${b.color})">${b.title}</a>`).join('')}</nav>
+      <div class="sheets">${bs.map(renderSheet).join('')}</div>
+    </div>`;
+}
+function renderAuthors(){
+  const cards = AUTHORS.map(([name, works, list]) => `<article class="acard" data-s="${(name+' '+works+' '+list.map(l=>l[0]).join(' ')).toLowerCase()}">
+    <h3>${name}</h3><div class="w">${works || '&nbsp;'}</div>
+    <ul>${list.map(([c,p]) => `<li><span>${c}</span><span class="pt">Chp ${p}</span></li>`).join('')}</ul></article>`).join('');
+  return `<div class="afilter"><label for="afind">Chercher un arrêt, un article ou une notion</label><input id="afind" type="search" placeholder="ex. Blanco, 1195, imprévision"></div><div class="authors" id="authors">${cards}</div>`;
+}
+
+/* ---------- liens SVG de la carte ---------- */
+let raf = 0;
+function drawLinks(){
+  const map = document.getElementById('map'); if (!map) return;
+  const svg = map.querySelector('svg.links');
+  if (getComputedStyle(svg).display === 'none') return;
+  const box = map.getBoundingClientRect();
+  const hub = map.querySelector('.hub').getBoundingClientRect();
+  svg.setAttribute('viewBox', `0 0 ${box.width} ${box.height}`);
+  svg.setAttribute('width', box.width); svg.setAttribute('height', box.height);
+  const hy = hub.top + hub.height/2 - box.top;
+  let d = '';
+  map.querySelectorAll('.node').forEach(n => {
+    const r = n.getBoundingClientRect();
+    const isLeft = !!n.closest('.col-left');
+    const x1 = (isLeft ? hub.left : hub.right) - box.left;
+    const x2 = (isLeft ? r.right : r.left) - box.left;
+    const y2 = r.top + r.height/2 - box.top;
+    const dx = (x2 - x1) * 0.6;
+    d += `<path d="M${x1},${hy} C${x1+dx},${hy} ${x2-dx},${y2} ${x2},${y2}" style="stroke:var(${n.dataset.color})"/><circle cx="${x2}" cy="${y2}" r="4" style="fill:var(${n.dataset.color})"/>`;
+  });
+  svg.innerHTML = d;
+}
+const schedule = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(drawLinks); };
+
+/* ---------- sommaire actif ---------- */
+let traf = 0;
+function watchSheets(){
+  const links = [...document.querySelectorAll('.toc a')];
+  if (!links.length) return;
+  let id = null;
+  document.querySelectorAll('.sheet').forEach(s => { if (s.getBoundingClientRect().top < 200) id = s.id; });
+  links.forEach(a => a.classList.toggle('on', a.dataset.target === id));
+}
+window.addEventListener('scroll', () => { cancelAnimationFrame(traf); traf = requestAnimationFrame(watchSheets); }, {passive:true});
+
+/* ---------- navigation ---------- */
+const view = document.getElementById('view');
+const tabsEl = document.getElementById('tabs');
+tabsEl.innerHTML = TABS.map(t => `<button class="tab" role="tab" id="tab-${t.id}" data-id="${t.id}" aria-selected="false"><span class="num">${t.num}</span>${t.label}</button>`).join('');
+
+let current = null;
+function go(id){ show(id); window.scrollTo({top:0}); try { if (location.hash.slice(1) !== id) location.hash = id; } catch(e){} }
+function show(id){
+  if (!TABS.find(t => t.id === id)) id = 'vue';
+  if (id === current) return;
+  current = id;
+  tabsEl.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.id === id)));
+  const m = MAPS.find(x => x.id === id);
+  view.innerHTML = m ? renderMap(m) : renderAuthors();
+  if (!m){
+    const inp = document.getElementById('afind');
+    inp.addEventListener('input', () => { const q = inp.value.trim().toLowerCase(); document.querySelectorAll('.acard').forEach(c => c.hidden = !!q && !c.dataset.s.includes(q)); });
+  }
+  schedule(); watchSheets();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedule);
+}
+function scrollToSheet(sid){ const el = document.getElementById(sid); if (el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'}); }
+tabsEl.addEventListener('click', e => { const b = e.target.closest('.tab'); if (b) go(b.dataset.id); });
+view.addEventListener('click', e => {
+  const g = e.target.closest('[data-go]');
+  if (g){ go(g.dataset.go); return; }
+  const t = e.target.closest('[data-target]');
+  if (t){ e.preventDefault(); scrollToSheet(t.dataset.target); }
+});
+window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+window.addEventListener('resize', schedule);
+show(location.hash.slice(1) || 'vue');
+</script>
+

@@ -168,3 +168,23 @@ Fait générateur contractuel (inexécution) ou non ; mêmes conditions.
 ### 5.4 Les causes exonératoires (cause étrangère)
 
 Faute de la victime (totale ou partielle), fait d'un tiers, force majeure (extérieure, imprévisible, irrésistible).
+
+Exonération totale si tous les caractères de la force majeure sont réunis, partielle sinon ; fait d'un tiers sans ces caractères → responsabilité **in solidum**.
+
+## 6. L'immutabilité du contrat et l'imprévision
+
+### 6.1 Le principe : l'immutabilité unilatérale
+
+Art. 1193 : modification seulement par consentement mutuel ; impossible d'imposer une révision, même si les circonstances changent. Arrêt **Canal de Craponne** (1876) : le juge ne peut réviser le contrat par équité. Évolution jurisprudentielle (Huard 1992, Chevassus-Marche 1998) sans régime précis jusqu'en 2016.
+
+### 6.2 L'exception : l'imprévision (art. 1195)
+
+≠ lésion (déséquilibre à la formation) : déséquilibre **en cours d'exécution**. Trois conditions cumulatives : changement **imprévisible** à la conclusion ; exécution **excessivement onéreuse** (pas impossible, sinon force majeure ; pas de seuil légal) ; risque **non accepté** par le débiteur. Effets : renégociation (en continuant d'exécuter) → refus/échec : résolution amiable ou adaptation par le juge d'un commun accord → à défaut d'accord dans un délai raisonnable, le juge, saisi par une partie (en pratique le débiteur), révise ou met fin au contrat.
+
+## 7. L'irrévocabilité du contrat
+
+Art. 1193 : on va jusqu'au terme. Ne vaut que pour les contrats **successifs à durée déterminée** (rupture anticipée = responsabilité contractuelle). Contrats instantanés : s'éteignent par l'exécution. Contrats à durée indéterminée (et perpétuels, requalifiés) : **résiliation à tout moment** avec **préavis** (loi, contrat ou délai raisonnable) ; limite : abus de résiliation → dommages et intérêts. Prorogation (art. 1213, même contrat prolongé avant l'échéance) ≠ renouvellement (art. 1214, nouveau contrat à durée indéterminée) ; tacite reconduction (art. 1215) = renouvellement.
+
+## 8. L'effet relatif du contrat
+
+Art. 1199 : obligations seulement entre les parties ; exception : **stipulation pour autrui** (assurance-vie). Mais le contrat est **opposable** aux tiers : le nouvel employeur qui embauche en connaissance d'une clause de non-concurrence engage sa responsabilité **délictuelle**.

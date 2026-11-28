@@ -1,4 +1,4 @@
-# Droit — Les sources du droit
+# Droit — Deuxième partie. Les sources du droit — Chapitre 1 : Les sources officielles du droit
 
 ## Définitions
 
@@ -31,7 +31,7 @@
 - **Règlement autonome** : acte réglementaire de portée générale, abstraite et impersonnelle (comme une loi), pris par l'exécutif dans une matière qui n'est pas réservée à la loi par l'article 34 — un pouvoir quasi législatif, qui n'a besoin d'aucune loi pour exister (« autonome » : *autos*, soi ; *nomos*, la loi).
 - **Règlement d'application** : acte réglementaire pris pour préciser les modalités concrètes d'application d'une loi — l'exécutif n'étant jamais tenu de le prendre, son absence peut priver une loi de tout effet pratique.
 - **Contrôle de légalité** : contrôle exercé par la justice administrative (tribunal administratif, Conseil d'État) sur la conformité d'un acte réglementaire (décret, arrêté) à la loi et, plus généralement, aux normes qui lui sont supérieures.
-- **Petites sources du droit** : actes de moindre importance, émanant d'autorités subordonnées à la loi et aux règlements, dont la portée créatrice de droit reste discutée — circulaires et instructions, réponses ministérielles, actes des autorités administratives indépendantes (AAI).
+- **Actes inférieurs (petites sources du droit)** : actes de moindre importance, émanant d'autorités subordonnées à la loi et aux règlements, dont la portée créatrice de droit reste discutée — circulaires et instructions, réponses ministérielles, actes des autorités administratives indépendantes (AAI).
 - **Circulaire (ou instruction)** : texte rédigé par une administration (généralement un ministère) pour préciser l'application d'une règle existante — en principe non créatrice de droit ; si elle outrepasse ce rôle en créant de véritables droits nouveaux (« dispositions impératives à caractère général »), elle peut être annulée par le juge.
 - **Réponse ministérielle** : réponse d'un ministre à une question écrite ou orale posée par un parlementaire (mécanisme des questions au gouvernement) — sa valeur créatrice de droit est contestée, mais certaines réponses sont en pratique appliquées comme si elles faisaient droit.
 - **Autorité administrative indépendante (AAI)** : autorité dotée d'un pouvoir de décision et parfois de sanction, en dehors de la hiérarchie administrative classique (exemples : l'ancienne HADOPI pour le téléchargement illégal, l'ARCOM pour la régulation audiovisuelle) — ses actes créent du droit, souvent qualifié de droit de la régulation.
@@ -43,31 +43,31 @@
 - **Règlement européen** : acte de droit dérivé directement applicable dans tous les États membres dès son adoption, sans mesure de transposition (exemple : le RGPD).
 - **Directive européenne** : acte de droit dérivé fixant un objectif à atteindre par les États membres, en leur laissant le choix des moyens — nécessite une **transposition** en droit interne dans un délai donné, faute de quoi elle peut devenir invocable directement à son expiration.
 
-## Introduction
+## Chapitre 1 : Les sources officielles du droit
 
 Après avoir étudié les caractères généraux de la règle de droit, le cours aborde une seconde grande question : celle des **sources du droit**, c'est-à-dire des lieux normatifs — les endroits où le droit est créé, les autorités qui peuvent légitimement créer des règles de droit.
 
-La question de savoir ce qui constitue une source du droit est elle-même débattue. Un auteur de référence cité en cours résume ainsi le système juridique français : « un corps de législation, complété par de la jurisprudence, le tout théorisé par les auteurs. » Trois sources sont donc envisageables : la **législation** au sens large (les règles posées par l'État), la **jurisprudence** (les décisions des juridictions supérieures — Cour de cassation dans l'ordre judiciaire, Conseil d'État dans l'ordre administratif — qui constituent des précédents dont les juges s'inspirent et dont les praticiens doivent tenir compte), et la **doctrine** (les écrits des juristes). Les deux dernières sont des **sources contestées** : certains leur refusent toute valeur de source du droit, d'autres soulignent au contraire leur influence réelle — par exemple les créations purement prétoriennes comme l'obligation naturelle (voir [droit-caracteres-de-la-regle-de-droit.md](droit-caracteres-de-la-regle-de-droit.md)), ou les interprétations doctrinales reprises ensuite par le législateur. Le cours rappelle à ce titre l'exemple historique romain : le Digeste (ou Pandectes), compilé au VIe siècle sur ordre de l'empereur, rassemblait pour l'essentiel non pas des lois mais des commentaires de jurisconsultes — la doctrine y jouait donc un rôle directement créateur de droit.
+La question de savoir ce qui constitue une source du droit est elle-même débattue. Un auteur de référence cité en cours résume ainsi le système juridique français : « un corps de législation, complété par de la jurisprudence, le tout théorisé par les auteurs. » Trois sources sont donc envisageables : la **législation** au sens large (les règles posées par l'État), la **jurisprudence** (les décisions des juridictions supérieures — Cour de cassation dans l'ordre judiciaire, Conseil d'État dans l'ordre administratif — qui constituent des précédents dont les juges s'inspirent et dont les praticiens doivent tenir compte), et la **doctrine** (les écrits des juristes). Les deux dernières sont des **sources contestées** : certains leur refusent toute valeur de source du droit, d'autres soulignent au contraire leur influence réelle — par exemple les créations purement prétoriennes comme l'obligation naturelle (voir [Chp 2](../chapitre2-caracteres-de-la-regle-de-droit/Chp%202-cours.md)), ou les interprétations doctrinales reprises ensuite par le législateur. Le cours rappelle à ce titre l'exemple historique romain : le Digeste (ou Pandectes), compilé au VIe siècle sur ordre de l'empereur, rassemblait pour l'essentiel non pas des lois mais des commentaires de jurisconsultes — la doctrine y jouait donc un rôle directement créateur de droit.
 
 Ce chapitre se concentre exclusivement sur les **sources officielles** du droit, laissant de côté les sources contestées (jurisprudence, doctrine).
 
-## Chapitre 1 — Les sources officielles du droit
-
 Il existe une **pluralité** de sources officielles du droit : plusieurs autorités en droit français sont créatrices de règles. Se pose alors la question de l'**articulation** de ces sources entre elles — comment concilier cette pluralité avec l'exigence d'un ordre juridique cohérent, c'est-à-dire que faire en cas de contradiction entre deux normes (par exemple entre une loi et un décret) ? Mais il faut d'abord étudier cette pluralité elle-même.
 
-### Section 1 — La pluralité des sources
+### Section 1 : La pluralité des sources
 
 On distingue deux grands ensembles de sources : les **sources internes** (les sources françaises) et les **sources externes** (relevant du droit international).
 
-#### §1. Les sources internes
+#### §1 - Les sources internes
 
 Contrairement à une intuition répandue, la loi n'est pas la source la plus importante du droit français : il existe un ordre, une **hiérarchie des normes** (référence à la théorie de Kelsen), au sommet de laquelle se trouve la **Constitution** (le pouvoir constituant), puis la **loi** (le pouvoir législatif), puis le **règlement** (non encore étudié en détail).
 
-##### A. La Constitution
+##### A - La constitution
 
 La Constitution est l'acte le plus important d'un État : elle est la **norme suprême** de l'ordre interne, ce qui signifie que toutes les autres normes doivent lui être conformes.
 
-**1. Le contenu de la Constitution.** La Constitution est l'ensemble des règles qui fondent l'autorité de l'État : elle organise les institutions, leur donne des pouvoirs, leur impose des limites, et garantit des libertés aux citoyens — en somme les grands piliers institutionnels et les règles fondamentales. C'est traditionnellement un texte court (une trentaine d'articles historiquement dans les constitutions françaises, même si certaines constitutions étrangères comptent plusieurs centaines d'articles) : la Constitution française actuelle en compte environ 80.
+**1. Le contenu de la Constitution**
+
+La Constitution est l'ensemble des règles qui fondent l'autorité de l'État : elle organise les institutions, leur donne des pouvoirs, leur impose des limites, et garantit des libertés aux citoyens — en somme les grands piliers institutionnels et les règles fondamentales. C'est traditionnellement un texte court (une trentaine d'articles historiquement dans les constitutions françaises, même si certaines constitutions étrangères comptent plusieurs centaines d'articles) : la Constitution française actuelle en compte environ 80.
 
 La Constitution en vigueur est celle de la **Ve République**, du **4 octobre 1958**. Son contexte historique est celui de la guerre d'Algérie et de l'effondrement de la IVe République, régime parlementaire à toute-puissance de l'Assemblée nationale où le gouvernement était constamment renversé. La crise de mai 1958 conduit au retour au pouvoir de Charles de Gaulle, chargé d'élaborer une nouvelle Constitution, adoptée entre l'été et l'automne 1958. L'objectif est d'instaurer un régime **semi-présidentiel** (dit de « rationalisation du parlementarisme ») substituant à la toute-puissance du pouvoir législatif un équilibre entre le Parlement et un exécutif renforcé, avec un **exécutif bicéphale** : le président de la République (irresponsable devant le Parlement) et le Premier ministre, chef du gouvernement (responsable devant le Parlement).
 
@@ -75,7 +75,9 @@ Le texte constitutionnel fixe notamment : les modalités d'élection et la duré
 
 Bien que censée être un texte stable — la racine latine de « constitution » renvoyant à l'idée de ce qui demeure, de ce qui se maintient, comme dans « statut » ou « institution » — la Constitution de 1958 a déjà été modifiée **25 fois**, dont 16 fois au cours des 30 dernières années (en moyenne tous les deux ans).
 
-**2. L'évolution des normes constitutionnelles — le bloc de constitutionnalité.** Puisque la Constitution est la norme suprême à laquelle toutes les autres normes doivent être conformes, l'étendue de ce qui est considéré comme « constitutionnel » est une question déterminante. Sous l'influence d'un courant doctrinal appelé le **néo-constitutionnalisme** (né dans les années 1950, développé dans les années 1970-80, en expansion depuis les années 1990), l'idée s'est répandue qu'une constitution ne devait pas se limiter à des règles techniques d'organisation des pouvoirs publics, mais devait aussi affirmer des principes et des valeurs — ce qui explique par exemple, en France, l'entrée de l'avortement dans la Constitution, ou, dans d'autres pays (Pologne, Hongrie), l'inscription de la famille fondée sur un père et une mère.
+**2. L'évolution des normes constitutionnelles**
+
+Puisque la Constitution est la norme suprême à laquelle toutes les autres normes doivent être conformes, l'étendue de ce qui est considéré comme « constitutionnel » est une question déterminante. Sous l'influence d'un courant doctrinal appelé le **néo-constitutionnalisme** (né dans les années 1950, développé dans les années 1970-80, en expansion depuis les années 1990), l'idée s'est répandue qu'une constitution ne devait pas se limiter à des règles techniques d'organisation des pouvoirs publics, mais devait aussi affirmer des principes et des valeurs — ce qui explique par exemple, en France, l'entrée de l'avortement dans la Constitution, ou, dans d'autres pays (Pologne, Hongrie), l'inscription de la famille fondée sur un père et une mère.
 
 C'est dans ce contexte qu'intervient un tournant majeur : la **décision du Conseil constitutionnel du 16 juillet 1971**, dite décision « Liberté d'association ». Ce jour-là, le Conseil constitutionnel — organe créé par la Constitution de 1958 pour veiller au respect de la répartition entre le domaine de la loi et celui du règlement — censure une loi non pas parce qu'elle empiète sur le domaine réglementaire, mais parce qu'elle n'est pas conforme à la **Déclaration des droits**. Il affirme ainsi qu'il contrôlera les lois non seulement au regard du texte de la Constitution, mais aussi au regard de tous les textes auxquels renvoie son préambule — à savoir le préambule de la Constitution de 1946 et la Déclaration des droits de l'homme et du citoyen (DDHC) de 1789. Le cours souligne le caractère contestable de cette décision : le préambule d'une constitution n'a, à l'origine, aucune portée juridique contraignante — il exprime des ambitions philosophiques et politiques, une filiation, non un dispositif normatif.
 
@@ -92,7 +94,9 @@ Le bloc de constitutionnalité continue de s'accroître, y compris dans ses norm
 
 Ce mouvement est rattaché par le cours à deux critiques plus générales : d'une part le risque, pour des organes non élus (en France, les neuf membres du Conseil constitutionnel), de créer eux-mêmes des normes qui s'imposent au législateur démocratiquement élu (577 députés) — un phénomène comparable à celui d'autres cours constitutionnelles (la Cour de Karlsruhe en Allemagne, la Cour suprême aux États-Unis) ; d'autre part la **fondamentalisation des droits**, c'est-à-dire la tendance à ériger en droit ou liberté « fondamental » un nombre croissant de prérogatives, alors que l'adjectif « fondamental » implique par définition une hiérarchie (le droit à la vie, par exemple, est présenté en cours comme plus fondamental que le droit de propriété) — tout ne peut, par nature, être également « au fondement ».
 
-##### B. La loi
+##### B - La Loi
+
+**1. La définition de la loi**
 
 La **loi** est l'acte du pouvoir législatif — en France, la règle écrite par le Parlement, composé de l'Assemblée nationale et du Sénat. Lorsque l'Assemblée nationale et le Sénat ne parviennent pas à s'accorder sur un texte au terme de la navette parlementaire, c'est l'Assemblée nationale qui a le dernier mot : elle seule est élue au suffrage universel direct et censée représenter directement la volonté nationale, alors que le Sénat est élu au suffrage indirect, par des élus locaux (maires, conseillers municipaux, etc.) qui élisent eux-mêmes les sénateurs.
 
@@ -103,11 +107,15 @@ On distingue quatre catégories de lois :
 3. la **loi organique** : une loi plus importante que la loi ordinaire, qui vient compléter et préciser la Constitution sans la modifier, en réglant le fonctionnement concret des pouvoirs publics (exemples cités : le nombre de parlementaires, l'organisation de la justice, l'autonomie financière des collectivités territoriales, la distinction entre les différents types de juridictions) ;
 4. la **loi référendaire** : proposée par le président de la République et soumise directement au peuple français, en application de l'**article 11** de la Constitution. Son objet est limité par la Constitution elle-même : l'organisation des pouvoirs publics, la politique économique, sociale ou environnementale de la nation et les services publics qui y concourent, ou l'autorisation de ratifier un traité ayant une incidence sur le fonctionnement des institutions. Particularité : le Conseil constitutionnel ne peut en principe pas censurer une loi référendaire, puisqu'elle exprime directement la souveraineté populaire — il s'est toutefois reconnu compétent pour contrôler les conditions d'organisation du référendum lui-même (position adoptée lorsque le général de Gaulle a utilisé la procédure de l'article 11, plutôt que celle de l'article 89, pour réviser la Constitution). Le dernier recours à une loi référendaire remonte à 2005.
 
-**1. La loi, source du droit affaiblie — la souveraineté de la loi en question.** Depuis la Révolution française, la France vit dans un système **légicentriste** : la loi est présentée comme l'expression de la volonté générale — une idée théorisée par Rousseau et reprise à l'article 6 de la Déclaration des droits de l'homme et du citoyen de 1789, selon lequel la loi est l'expression de la volonté générale, laquelle, par définition, ne peut se tromper. La loi devient ainsi, dès la Révolution, l'instrument politique majeur pour renverser l'Ancien Régime, et fait l'objet d'un véritable culte (représentations allégoriques associant la Loi et le Roi, « club des nomophiles »).
+Depuis la Révolution française, la France vit dans un système **légicentriste** : la loi est présentée comme l'expression de la volonté générale — une idée théorisée par Rousseau et reprise à l'article 6 de la Déclaration des droits de l'homme et du citoyen de 1789, selon lequel la loi est l'expression de la volonté générale, laquelle, par définition, ne peut se tromper. La loi devient ainsi, dès la Révolution, l'instrument politique majeur pour renverser l'Ancien Régime, et fait l'objet d'un véritable culte (représentations allégoriques associant la Loi et le Roi, « club des nomophiles »).
 
 Sous la Troisième République, lorsque l'Assemblée, trop divisée, ne parvenait plus à légiférer, elle a pris l'habitude de déléguer ce pouvoir au gouvernement par des **décrets-lois** : des actes formellement réglementaires mais qui, de fait, faisaient office de loi.
 
+**2. Le domaine de la loi**
+
 Depuis la Constitution de 1958, le législateur n'est plus tout-puissant : l'article 34 de la Constitution énumère limitativement les matières relevant du **domaine de la loi** — une nouveauté du droit constitutionnel français. Ce qui n'y figure pas relève, par défaut, du **domaine du règlement** (article 37). C'est un partage de compétences entre le législatif, qui peut déposer des propositions de loi, et l'exécutif, qui peut déposer des projets de loi. La liste de l'article 34 est à la fois **exhaustive** (tout ce qui relève de la loi y figure) et **limitative** (tout ce qui n'y figure pas relève du règlement) ; elle porte sur les matières jugées les plus importantes, notamment celles qui protègent le citoyen face à l'État — la détermination des crimes et délits, les impôts, la nationalité, les libertés publiques, le régime de la sécurité sociale, etc. C'est une **compétence d'attribution** : le législateur fixe les grands principes, l'exécutif en précise les modalités d'exécution.
+
+**3. La crise de la loi**
 
 Malgré ce statut privilégié, la loi connaît aujourd'hui une véritable **crise**, manifestée par deux phénomènes :
 
@@ -117,41 +125,43 @@ Malgré ce statut privilégié, la loi connaît aujourd'hui une véritable **cri
   - le **contrôle a posteriori**, apparu en 2008 avec la **question prioritaire de constitutionnalité (QPC)** : une loi déjà en vigueur, même ancienne (1930, voire 1916), peut être déférée au Conseil constitutionnel par une partie à un procès, sous réserve d'un filtrage par la Cour de cassation ou le Conseil d'État (caractère sérieux et nouveau de la question) ;
   - le **contrôle de conventionnalité**, exercé par le juge judiciaire : il vérifie si la loi est conforme aux traités internationaux ratifiés par la France et, en cas de contrariété, écarte son application dans le cas d'espèce (sans pouvoir l'annuler). Exemples cités : l'interdiction française de la procréation médicalement assistée post mortem, écartée au nom du droit à la vie privée garanti par l'article 8 de la Convention européenne de sauvegarde des droits de l'homme (le juge estimant que ce droit protège aussi la vie sexuelle et familiale) ; ou encore l'application atténuée de la prohibition de l'inceste dans un cas où l'exclusion de la succession d'un enfant né d'une relation incestueuse ancienne a été jugée disproportionnée. Le cours souligne le caractère très extensif de l'interprétation de l'article 8 par la Cour européenne des droits de l'homme (CEDH), dont l'objet initial, en 1950, visait surtout à protéger les correspondances privées dans le contexte de la guerre froide.
 
-##### C. Le règlement
+##### C - Le règlement
 
 Le **pouvoir réglementaire** est la compétence donnée par la Constitution (article 37) au pouvoir exécutif pour élaborer des règles de droit — une **compétence de principe** : toute matière non attribuée à la loi par l'article 34 en relève par défaut.
 
-**1. Les auteurs et les actes du pouvoir réglementaire.** Le président de la République et le Premier ministre adoptent des **décrets**, le niveau le plus élevé des actes réglementaires. Les ministres, préfets et maires prennent des **arrêtés** — ministériels (voire interministériels, lorsque plusieurs ministres sont associés), préfectoraux (à l'échelle du département) ou municipaux (à l'échelle de la commune), le champ d'application variant selon l'auteur.
+**Les auteurs et les actes du pouvoir réglementaire.** Le président de la République et le Premier ministre adoptent des **décrets**, le niveau le plus élevé des actes réglementaires. Les ministres, préfets et maires prennent des **arrêtés** — ministériels (voire interministériels, lorsque plusieurs ministres sont associés), préfectoraux (à l'échelle du département) ou municipaux (à l'échelle de la commune), le champ d'application variant selon l'auteur.
 
-**2. Les deux natures d'actes réglementaires.** Un acte réglementaire peut être :
+**Les natures d'actes réglementaires.** Un acte réglementaire peut être :
 - un **acte individuel**, qui ne concerne qu'une personne ou une situation déterminée (exemple : un arrêté ministériel de nomination, un arrêté municipal autorisant à bloquer une rue) ;
 - un **règlement autonome**, de portée générale et impersonnelle comme une loi, pris dans une matière non réservée à la loi par l'article 34 — un pouvoir quasi législatif, qui n'a besoin d'aucune loi pour exister (« autonome » : de *autos*, soi, et *nomos*, la loi) ;
 - un **règlement d'application**, destiné à préciser les modalités concrètes d'application d'une loi. Piège du régime : l'exécutif n'est jamais tenu de prendre ce règlement d'application ; s'il ne le fait pas, la loi reste sans effet pratique — un moyen, pour le gouvernement, de faire échec à une loi votée par le Parlement sans jamais s'y opposer frontalement.
 
-**3. Les mécanismes de contrôle du respect de la hiérarchie des normes.**
+**Les mécanismes de contrôle du respect de la hiérarchie des normes.**
 - L'**irrecevabilité** d'une proposition de loi : le président de l'Assemblée nationale ou du Sénat peut refuser d'examiner une proposition dont l'objet relève du domaine réglementaire (article 37) plutôt que du domaine de la loi (article 34).
 - Le contrôle du **Conseil constitutionnel** : sa mission d'origine était précisément de vérifier qu'une loi votée ne déborde pas sur le domaine réglementaire et reste conforme à son propre domaine de compétence.
 - Le **contrôle de légalité**, exercé par la justice administrative (tribunal administratif pour un arrêté municipal, Conseil d'État pour un décret du Premier ministre, par exemple) : tout citoyen peut demander au juge administratif de vérifier qu'un règlement est conforme à la loi ; s'il ne l'est pas, il est annulé et cesse de produire ses effets.
 
 La saisine du Conseil constitutionnel reste, quant à elle, restreinte : président de la République, Premier ministre, président de l'Assemblée nationale, président du Sénat, ou un groupe de 60 députés ou 60 sénateurs (pour le contrôle a priori) ; le Conseil ne peut jamais s'autosaisir. Pour la QPC (contrôle a posteriori), la saisine passe par les parties à un procès, sous réserve du filtrage déjà mentionné.
 
-##### D. Les petites sources du droit
+##### D - Les actes inférieurs
 
-Au-delà de la Constitution, de la loi et du règlement — les trois « grandes sources » —, il existe des **petites sources du droit** : des actes de moindre importance, émanant d'autorités subordonnées à la loi et aux règlements, dont la qualité de source du droit reste débattue.
+Au-delà de la Constitution, de la loi et du règlement — les trois « grandes sources » —, il existe des **actes inférieurs**, ou **petites sources du droit** : des actes de moindre importance, émanant d'autorités subordonnées à la loi et aux règlements, dont la qualité de source du droit reste débattue.
 
 - Les **circulaires (ou instructions)**, rédigées par les administrations (généralement les ministères), destinées en principe à expliquer l'application d'une règle existante, sans en créer de nouvelle. Lorsqu'une circulaire outrepasse ce rôle et crée de véritables droits nouveaux (« dispositions impératives à caractère général »), le juge peut l'annuler.
 - Les **réponses ministérielles**, données par un ministre dans le cadre du mécanisme des questions au gouvernement (questions écrites ou orales posées par les parlementaires). Leur valeur de source du droit est contestée, mais certaines réponses sont en pratique suivies comme si elles faisaient droit — exemple cité : une réponse ministérielle sur le télétravail, contraire au Code du travail en vigueur, mais néanmoins validée par les tribunaux dans un litige.
 - Les actes des **autorités administratives indépendantes (AAI)**, dotées d'un pouvoir de décision et parfois de sanction (exemples cités : l'ancienne HADOPI, chargée de la lutte contre le téléchargement illégal ; l'ARCOM, qui a censuré à plusieurs reprises des chaînes de télévision, parfois pour des sommes considérables). Ces actes créent un droit souvent qualifié de droit de la régulation, proche par certains aspects du droit souple (*soft law*).
 
-#### §2. Les sources externes
+#### §2 - Les sources internationales
 
-Les **sources externes** relèvent du droit international. On en distingue trois catégories : les sources internationales au sens strict (à vocation mondiale), les sources régionales ou « internationalité locale » (limitées à une zone géographique, comme l'Union européenne), et les institutions régionales comme le Conseil de l'Europe et la Convention européenne des droits de l'homme (CEDH), qui constituent un ordre distinct de celui de l'Union européenne.
+Les **sources internationales** (ou externes) relèvent du droit international. On en distingue trois catégories : les sources internationales au sens strict (à vocation mondiale), les sources régionales ou « internationalité locale » (limitées à une zone géographique, comme l'Union européenne), et les institutions régionales comme le Conseil de l'Europe et la Convention européenne des droits de l'homme (CEDH), qui constituent un ordre distinct de celui de l'Union européenne.
 
-##### A. Les traités internationaux
+##### A - Les traités internationaux
 
 Un **traité international** est un accord international conclu par écrit, impliquant au moins deux États — quel que soit le nom employé (traité, pacte, convention, charte), la réalité juridique reste la même. On ne peut, à proprement parler, parler d'un véritable « ordre juridique international » : contrairement à un ordre juridique interne, le droit international ne dispose pas d'une autorité générale capable de sanctionner la violation de ses règles, les juridictions internationales existantes étant peu nombreuses et fondées, pour la plupart, sur une juridiction facultative (un État n'est jamais tenu d'accepter d'être jugé, en vertu du principe de souveraineté).
 
-**1. L'élaboration des traités.** La Constitution de 1958 y consacre un titre spécifique. Le processus comprend deux étapes principales :
+**1. L'adoption ou l'élaboration des traités internationaux**
+
+La Constitution de 1958 y consacre un titre spécifique. Le processus comprend deux étapes principales :
 
 1. la **négociation**, entre les représentants des États (souvent dans le cadre d'une conférence internationale), aboutissant à un texte de compromis puis à sa **signature** — celle-ci fige le texte, mais ne le rend pas encore obligatoire ;
 2. la **ratification**, par laquelle chaque État accepte formellement, en son nom, de se lier au texte signé. Un État peut refuser de ratifier un traité qu'il a pourtant signé, et le délai de ratification peut être long (exemple cité : le Pacte international relatif aux droits civils et politiques, signé en 1966, n'a été ratifié par la France qu'en 1980). En pratique, les traités ne deviennent souvent applicables qu'après un nombre minimal de ratifications.
@@ -160,16 +170,24 @@ En France, la ratification relève en principe du **président de la République
 
 Un traité peut être soumis au **Conseil constitutionnel** (article 54 de la Constitution) s'il contient des dispositions contraires à la Constitution. En principe, la hiérarchie des normes est ainsi préservée : le traité se situe au-dessus de la loi mais en dessous de la Constitution. En pratique, cependant, lorsque la France souhaite malgré tout ratifier un traité contraire à la Constitution, c'est le plus souvent la **Constitution elle-même qui est modifiée** pour le rendre compatible — ce qui s'est répété à chaque étape de la construction européenne.
 
-**2. L'application des traités.** Une fois ratifié, un traité peut, en principe, être appliqué directement dans l'ordre juridique interne : c'est le principe de l'**applicabilité directe**, qui permet à tout justiciable de saisir une juridiction française pour en demander l'application. Mais certains traités ne créent des obligations qu'à l'égard des États, sans conférer de droits directement invocables par les particuliers ; en cas de doute, c'est au juge qu'il revient de trancher. Exemple emblématique : la Convention de New York relative aux droits de l'enfant (1989), d'abord jugée dépourvue d'applicabilité directe par la Cour de cassation en 1993, puis reconnue d'applicabilité directe lors d'un revirement de jurisprudence en 2005, au motif que certaines de ses dispositions créent de véritables droits subjectifs pour les individus — c'est notamment de cette convention qu'est issue la notion d'**intérêt supérieur de l'enfant**.
+**2. L'effet ou l'application des traités**
 
-##### B. Le droit de l'Union européenne
+Une fois ratifié, un traité peut, en principe, être appliqué directement dans l'ordre juridique interne : c'est le principe de l'**applicabilité directe**, qui permet à tout justiciable de saisir une juridiction française pour en demander l'application. Mais certains traités ne créent des obligations qu'à l'égard des États, sans conférer de droits directement invocables par les particuliers ; en cas de doute, c'est au juge qu'il revient de trancher. Exemple emblématique : la Convention de New York relative aux droits de l'enfant (1989), d'abord jugée dépourvue d'applicabilité directe par la Cour de cassation en 1993, puis reconnue d'applicabilité directe lors d'un revirement de jurisprudence en 2005, au motif que certaines de ses dispositions créent de véritables droits subjectifs pour les individus — c'est notamment de cette convention qu'est issue la notion d'**intérêt supérieur de l'enfant**.
 
-L'Union européenne est née, à l'origine, d'une union de six pays fondée par le **traité de Rome** en 1957 ; certains États européens (Suisse, Islande, Saint-Marin, Andorre) n'en sont pas membres. C'est une institution internationale régionale qui a elle-même créé d'autres institutions, dotées de la faculté de créer du droit. On distingue deux types de règles :
+##### B - Le droit de l'Union européenne
 
-- le **droit primaire** : le droit des traités fondateurs et modificatifs eux-mêmes — traité de Rome (1957), Acte unique européen (1986), traité de Maastricht (1992), traité d'Amsterdam (1997), traité de Nice (2001), projet de traité constitutionnel européen (rejeté par référendum en France en 2005), traité de Lisbonne (2007). C'est un droit de nature internationale, qui fixe les règles structurelles de l'Union — parfois qualifiées de « Constitution européenne » au sens matériel. L'Union européenne constitue à cet égard une construction *sui generis*, à mi-chemin entre la confédération et la fédération ;
-- le **droit dérivé** : le droit créé par les institutions de l'Union elles-mêmes (Parlement européen, Commission, etc.), au premier rang duquel :
-  - le **règlement européen**, directement applicable dans tous les États membres dès son adoption, sans mesure de transposition (exemple : le Règlement général sur la protection des données, RGPD) ;
-  - la **directive européenne**, qui fixe un objectif à atteindre en laissant à chaque État le choix des moyens, et nécessite une **transposition** en droit interne dans un délai donné (souvent quelques années) — environ 80 % de l'activité législative actuelle du Parlement français consisterait en la transposition de directives européennes. Si l'État ne transpose pas la directive dans le délai imparti, un justiciable peut, à l'expiration de ce délai, en demander l'application directe devant le juge national.
+L'Union européenne est née, à l'origine, d'une union de six pays fondée par le **traité de Rome** en 1957 ; certains États européens (Suisse, Islande, Saint-Marin, Andorre) n'en sont pas membres. C'est une institution internationale régionale qui a elle-même créé d'autres institutions, dotées de la faculté de créer du droit. On distingue deux types de règles.
+
+**1. Le droit primaire**
+
+Le **droit primaire** est le droit des traités fondateurs et modificatifs eux-mêmes — traité de Rome (1957), Acte unique européen (1986), traité de Maastricht (1992), traité d'Amsterdam (1997), traité de Nice (2001), projet de traité constitutionnel européen (rejeté par référendum en France en 2005), traité de Lisbonne (2007). C'est un droit de nature internationale, qui fixe les règles structurelles de l'Union — parfois qualifiées de « Constitution européenne » au sens matériel. L'Union européenne constitue à cet égard une construction *sui generis*, à mi-chemin entre la confédération et la fédération.
+
+**2. Le droit dérivé**
+
+Le **droit dérivé** est le droit créé par les institutions de l'Union elles-mêmes (Parlement européen, Commission, etc.), au premier rang duquel :
+
+- le **règlement européen**, directement applicable dans tous les États membres dès son adoption, sans mesure de transposition (exemple : le Règlement général sur la protection des données, RGPD) ;
+- la **directive européenne**, qui fixe un objectif à atteindre en laissant à chaque État le choix des moyens, et nécessite une **transposition** en droit interne dans un délai donné (souvent quelques années) — environ 80 % de l'activité législative actuelle du Parlement français consisterait en la transposition de directives européennes. Si l'État ne transpose pas la directive dans le délai imparti, un justiciable peut, à l'expiration de ce délai, en demander l'application directe devant le juge national.
 
 <!-- SOURCES INTÉGRÉES
 - Droit 5-transcript ✅.txt (partie 2 uniquement : à partir de « Les sources du droit » ; la première partie de ce fichier porte sur un autre chapitre, voir droit-caracteres-de-la-regle-de-droit.md)

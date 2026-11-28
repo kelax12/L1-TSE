@@ -1,4 +1,4 @@
-# Droit — La finalité du droit (résumé)
+# Droit — Première partie. La définition du droit — Chapitre 1 : La finalité du droit (résumé)
 
 ## Définitions
 
@@ -43,51 +43,62 @@
 - **École de Chicago** (Posner) : le droit se traduit en prix explicites et coûts implicites, prédisant le comportement des acteurs (rationalité, Friedman).
 - **École de Toulouse** (Laffont, Tirole) : le contrat comme outil pour résoudre l'asymétrie d'information ; méfiance envers la fixation *a posteriori* de la valeur par le juge.
 
-## Introduction — Le lien entre la règle et la justice
+## Chapitre 1 : La finalité du droit
 
 Certaines règles sont perçues comme justes d'instinct (ne pas tuer, voler). D'autres sont de simples conventions neutres à l'origine mais obligatoires une fois posées (rouler à droite). D'autres semblent injustes à première vue mais servent la justice (la prescription protège contre la remontée indéfinie du passé). Enfin, une loi peut être franchement injuste : selon Saint Augustin, elle n'est alors pas une vraie loi et n'appelle pas l'obéissance.
 
 Cela conduit à distinguer **légalité** (respect des formes) et **légitimité** (conformité au juste). D'où la question centrale : quelle est la source du droit qui le rend obligatoire ?
 
-## Chapitre 1 — La finalité du droit
-
 Deux discours : le premier fait de la **justice** la finalité du droit, le second lui substitue l'**utilité**.
 
-### Section 1 — La justice
+### Section 1 : La justice
 
 Aristote distingue plusieurs sens de la justice.
 
-#### §1. Les divisions de la justice
+#### §1 : Les divisions de la justice
 
-**A. La justice générale** : la moralité au sens large, la vertu universelle — du côté de l'individu (vertu sociale) et du côté du législateur (lois vertueuses). Proche de la morale, socle minimal de toute société (ne pas tuer, voler, mentir).
+##### A - La justice générale
 
-**B. La justice particulière** : concerne les biens et échanges. Nécessite un tiers désintéressé (législateur, juge) pour garantir le juste partage. Le droit ne vise que les biens extérieurs (l'avoir), jamais l'être. Sans société, pas de droit.
+la moralité au sens large, la vertu universelle — du côté de l'individu (vertu sociale) et du côté du législateur (lois vertueuses). Proche de la morale, socle minimal de toute société (ne pas tuer, voler, mentir).
 
-1. **Justice distributive** : proportion entre individu et société (impôt proportionnel : $\frac{6}{4}=\frac{3}{2}$ ; allocations familiales).
-2. **Justice commutative** : égalité stricte entre particuliers (contrat de travail, vente) ; déséquilibre volontaire (contrat) ou involontaire (vol, accident) à rétablir ; le prix ne dépend pas de la personne.
+##### B - La justice particulière
 
-#### §2. Le contenu de la justice
+concerne les biens et échanges. Nécessite un tiers désintéressé (législateur, juge) pour garantir le juste partage. Le droit ne vise que les biens extérieurs (l'avoir), jamais l'être. Sans société, pas de droit.
+
+**1. La justice distributive** : proportion entre individu et société (impôt proportionnel : $\frac{6}{4}=\frac{3}{2}$ ; allocations familiales).
+
+**2. La justice commutative** : égalité stricte entre particuliers (contrat de travail, vente) ; déséquilibre volontaire (contrat) ou involontaire (vol, accident) à rétablir ; le prix ne dépend pas de la personne.
+
+#### §2 : Le contenu de la justice
 
 Définition romaine : « la volonté perpétuelle et constante d'attribuer à chacun son dû. »
 
-**A. Le droit naturel** : dû par la nature des choses (droit à la réputation). Antigone désobéit à une loi contraire à la nature. Grotius déplace le fondement vers la raison humaine (droit naturel moderne).
+##### A - Le droit naturel
 
-**B. Le droit positif** : posé par la société, doit compléter le droit naturel sans le contredire (majorité fixée à 18 ans ; le vol ne peut jamais être légitimé).
+dû par la nature des choses (droit à la réputation). Antigone désobéit à une loi contraire à la nature. Grotius déplace le fondement vers la raison humaine (droit naturel moderne).
 
-### Section 2 — L'utilité
+##### B - Le droit positif
+
+posé par la société, doit compléter le droit naturel sans le contredire (majorité fixée à 18 ans ; le vol ne peut jamais être légitimé).
+
+### Section 2 : L'utilité
 
 À partir de la Révolution française, le droit est pensé comme simple outil, détaché de la justice.
 
-#### §1. Le positivisme
+#### §1 : Le positivisme
 
-**A. Positivisme sociologique** : le droit reflète le fait social (risque de relativisme).
+##### A - Le positivisme sociologique
 
-**B. Positivisme étatique** (Kelsen) : le droit obéit parce qu'il vient de l'État ; pyramide des normes, système auto-référentiel, tempéré par la norme fondamentale hypothétique.
+le droit reflète le fait social (risque de relativisme).
 
-#### §2. Les droits de l'homme
+##### B - Le positivisme étatique
+
+(Kelsen) le droit obéit parce qu'il vient de l'État ; pyramide des normes, système auto-référentiel, tempéré par la norme fondamentale hypothétique.
+
+#### §2 : Les droits de l'homme
 
 Contrat social (Hobbes). Trois générations : 1re (droits contre l'État), 2e (droits à l'État, État-providence), 3e (droits fondamentaux, risque de banalisation).
 
-#### §3. La pensée économique
+#### §3 : La pensée économique
 
 École autrichienne (Hayek : limiter l'État). École de Chicago (Posner : prix explicites/implicites, rationalité). École de Toulouse (Laffont, Tirole : le contrat contre l'asymétrie d'information).

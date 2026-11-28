@@ -1,4 +1,4 @@
-# Droit — La finalité du droit (flashcards)
+# Droit — Première partie. La définition du droit — Chapitre 1 : La finalité du droit (flashcards)
 
 ## Définitions
 
@@ -62,8 +62,6 @@ La légalité est le fait qu'une règle ait été adoptée selon les formes en v
 
 Qu'une loi injuste n'est pas une loi mais une corruption de la loi, et qu'elle n'appelle pas l'obéissance.
 
-## Définitions
-
 ### Les catégories de la justice selon Aristote
 
 11. Qu'est-ce que la justice générale chez Aristote ?
@@ -100,21 +98,25 @@ Le juge, celui qui tranche et qui partage.
 
 La volonté perpétuelle et constante d'attribuer à chacun son dû.
 
-## Chapitre 1 — La finalité du droit
+## Chapitre 1 : La finalité du droit
 
-### Section 1 — La justice
+### Section 1 : La justice
 
 17. Quels sont les deux grands discours historiques sur la finalité du droit ?
 
 Le discours de la justice, puis le discours de l'utilité.
 
-### §1. Les divisions de la justice
+#### §1 : Les divisions de la justice
+
+##### A - La justice générale
 
 18. Quels sont les deux versants de la justice générale selon Aristote ?
 
 Du côté de l'individu (vertu sociale) et du côté du législateur (faire des lois vertueuses visant le bien commun).
 
 
+
+##### B - La justice particulière
 
 19. Pourquoi dit-on que la justice particulière requiert un tiers désintéressé ?
 
@@ -134,6 +136,8 @@ Parce que le droit suppose un partage entre au moins deux personnes ; seul, un i
 
 
 
+**1. La justice distributive**
+
 22. Dans l'exemple de l'impôt proportionnel, pourquoi le système est-il considéré comme juste malgré des montants d'impôt différents ?
 
 Parce que le rapport entre le revenu et l'impôt payé reste proportionnellement identique pour chacun (justice distributive, pas égalité stricte).
@@ -145,6 +149,8 @@ Parce que le rapport entre le revenu et l'impôt payé reste proportionnellement
 Les allocations familiales, modulées selon le nombre d'enfants.
 
 
+
+**2. La justice commutative**
 
 24. Dans un contrat de travail, quelle forme de justice s'applique et pourquoi ?
 
@@ -162,13 +168,15 @@ Non : la justice commutative ne fait pas acception des personnes, le prix est id
 
 Oui, par exemple un vol ou un accident ; il doit alors être compensé (assurance, indemnité du juge).
 
-### §2. Le contenu de la justice
+#### §2 : Le contenu de la justice
 
 27. Quelles sont les deux sources possibles d'une dette de justice ?
 
 Le droit naturel et le droit positif.
 
 
+
+##### A - Le droit naturel
 
 28. Qu'est-ce que le droit naturel (jusnaturalisme) ?
 
@@ -200,6 +208,8 @@ Il déplace le fondement du droit de la nature des choses en général vers la s
 
 
 
+##### B - Le droit positif
+
 33. Qu'est-ce que le droit positif ?
 
 Le droit posé par une société donnée, par convention et volonté humaine.
@@ -216,13 +226,15 @@ Non : une mesure de droit positif n'est juste que si elle est conforme au droit 
 
 La fixation de l'âge de la majorité à 18 ans.
 
-### Section 2 — L'utilité
+### Section 2 : L'utilité
 
 36. Que remet en cause le positivisme par rapport au rapport droit naturel/droit positif ?
 
 Il affirme que le droit positif ne tire plus sa validité du droit naturel et se suffit à lui-même.
 
-### §1. Le positivisme
+#### §1 : Le positivisme
+
+##### A - Le positivisme sociologique
 
 37. Qu'affirme le positivisme sociologique sur le fondement du droit ?
 
@@ -235,6 +247,8 @@ Que le droit trouve son fondement dans le fait social, reflet des mœurs et de l
 Le relativisme : si la loi n'est que le reflet d'une opinion mouvante, elle ne vise plus le juste mais la seule conformité au moment présent.
 
 
+
+##### B - Le positivisme étatique
 
 39. Qu'affirme le positivisme étatique sur le caractère obligatoire du droit ?
 
@@ -258,7 +272,7 @@ Un système où chaque règle tire sa légitimité de sa seule conformité à la
 
 Une norme suprême, au-dessus de la Constitution, qui sert de chaînon logique pour justifier l'obéissance à l'ensemble du système.
 
-### §2. Les droits de l'homme
+#### §2 : Les droits de l'homme
 
 43. Quelle théorie de Hobbes est à l'origine de la pensée des droits de l'homme ?
 
@@ -288,7 +302,7 @@ L'humanité et la planète : dignité humaine, environnement, paix universelle.
 
 Que tout besoin individuel ou communautaire cherche à être reconnu comme un droit opposable à l'ensemble de la société.
 
-### §3. La pensée économique
+#### §3 : La pensée économique
 
 48. Que défend Hayek (école autrichienne) sur le rôle du droit face à l'État ?
 
