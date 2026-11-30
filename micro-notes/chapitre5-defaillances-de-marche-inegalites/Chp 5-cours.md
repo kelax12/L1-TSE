@@ -33,6 +33,7 @@
 - **Coûts de transaction** : coûts de la négociation elle-même (se coordonner, mesurer le dommage, faire respecter l'accord).
 - **Coût de réduction** : coût, pour une entreprise, d'éviter l'émission d'une tonne de CO2.
 - **Marché des droits à polluer (permis d'émission négociables)** : mécanisme où l'État attribue des droits d'émettre des GES que les entreprises achètent et vendent selon leurs coûts de réduction.
+- **Quota d'émission** : quantité maximale de GES qu'un droit à polluer autorise à émettre ; le droit d'émettre est limité, d'où le terme de quota.
 
 ### Efficacité et inégalités
 
@@ -240,7 +241,7 @@ Appliqué à l'environnement : imposer une **norme** qui fixe le mode de réduct
 
 Le **système de permis d'émission négociables** découle directement de l'idée de Coase : c'est l'attribution d'un **droit de propriété**, le droit d'émettre des gaz à effet de serre.
 
-- L'État attribue des droits d'émission aux entreprises.
+- L'État attribue des droits d'émission aux entreprises. Ce droit d'émettre est **limité à une certaine quantité** : c'est pourquoi on parle de **quotas**.
 - Les entreprises achètent ou vendent ces droits selon leur **coût de réduction** des émissions.
 
 Exemple : deux entreprises doivent réduire leurs émissions.

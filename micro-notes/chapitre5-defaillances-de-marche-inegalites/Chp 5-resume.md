@@ -81,6 +81,7 @@
 
 ### 4.5 Le marché des droits à polluer
 
+- Droits d'émission limités à une quantité donnée (**quotas**), échangeables entre entreprises.
 - Coûts de réduction de 15 € et 10 € par tCO2 : l'entreprise 1 paie l'entreprise 2 entre 10 et 15 € pour réduire à sa place → réduction obtenue au coût minimal.
 
 ### 4.6 Pour résumer
