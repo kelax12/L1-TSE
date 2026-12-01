@@ -148,9 +148,9 @@ Cette logique explique l'existence des **paradis fiscaux** (un État qui choisit
 
 #### Le pétrole : Koweït et Bahreïn
 
-Deux pays producteurs produisent chacun 40 millions de barils, vendus 40 $ le baril : le gain de chacun (net des coûts de production) est de 1 milliard de dollars. S'ils baissaient tous les deux leur production à 30 millions de barils, le prix monterait à 60 $ et chacun gagnerait 1,25 milliard.
+Deux pays producteurs produisent chacun 40 millions de barils, vendus 40 \$ le baril : le gain de chacun (net des coûts de production) est de 1 milliard de dollars. S'ils baissaient tous les deux leur production à 30 millions de barils, le prix monterait à 60 \$ et chacun gagnerait 1,25 milliard.
 
-Mais si un seul pays réduit sa production, le prix n'atteint que 50 $ : celui qui continue à produire 40 millions gagne 1,5 milliard, tandis que celui qui a réduit tombe à 0,9 milliard.
+Mais si un seul pays réduit sa production, le prix n'atteint que 50 \$ : celui qui continue à produire 40 millions gagne 1,5 milliard, tandis que celui qui a réduit tombe à 0,9 milliard.
 
 Les **stratégies** de chaque pays sont « produire 30 millions » et « produire 40 millions » (on pourrait aussi modéliser la quantité comme une variable continue choisie pour maximiser son profit compte tenu de la quantité de l'autre, ce qui relève d'un cours plus avancé). Les deux pays ont les mêmes coûts, les mêmes prix et les mêmes informations : chacun peut donc anticiper le raisonnement de l'autre.
 

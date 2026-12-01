@@ -55,7 +55,7 @@ $PIB_{réel,t} = \sum_i p_i^{t_0} q_i^t$ (prix d'une année de base $t_0$ fixés
 
 ### 2.7 PIB/tête et PPA
 
-PIB/tête permet de comparer des pays de taille différente ; le PIB en PPA corrige en plus les écarts de niveau de prix entre pays (ex : Inde 2 484 $ nominal vs 10 175 $ en PPA en 2023). Repères 2025 : classement PIB nominal USA > Chine > Allemagne > Japon > Inde > UK > France (~3 000 Md€, PIB/tête ~40 000 €) ; classement PIB/tête très différent (Luxembourg, Irlande, Suisse, Norvège, Singapour en tête ; USA 7ᵉ ; Inde ~148ᵉ malgré son PIB nominal élevé).
+PIB/tête permet de comparer des pays de taille différente ; le PIB en PPA corrige en plus les écarts de niveau de prix entre pays (ex : Inde 2 484 \$ nominal vs 10 175 \$ en PPA en 2023). Repères 2025 : classement PIB nominal USA > Chine > Allemagne > Japon > Inde > UK > France (~3 000 Md€, PIB/tête ~40 000 €) ; classement PIB/tête très différent (Luxembourg, Irlande, Suisse, Norvège, Singapour en tête ; USA 7ᵉ ; Inde ~148ᵉ malgré son PIB nominal élevé).
 
 ### 2.8-2.9 Limites du PIB comme mesure du bien-être, indices complémentaires
 

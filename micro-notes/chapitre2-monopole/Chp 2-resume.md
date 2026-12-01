@@ -62,7 +62,7 @@ Pente négative pour deux raisons : moins de consommateurs intéressés quand le
 
 ### 2.5 Exemple : électrification d'un pays
 
-Au Kenya (environ 364 M$, Banque mondiale), expérimentation aléatoire : groupe témoin à 398 $ et trois groupes subventionnés (prix effectifs 284 $, 171 $, gratuit) pour estimer la demande de raccordement. Elle permet d'arbitrer entre coût budgétaire et proportion de ménages raccordés.
+Au Kenya (environ 364 M\$, Banque mondiale), expérimentation aléatoire : groupe témoin à 398 \$ et trois groupes subventionnés (prix effectifs 284 \$, 171 \$, gratuit) pour estimer la demande de raccordement. Elle permet d'arbitrer entre coût budgétaire et proportion de ménages raccordés.
 
 ### 2.6 La discrimination tarifaire
 

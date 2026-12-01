@@ -197,7 +197,7 @@ Pour tenir compte de la taille de la population, on calcule un **PIB par habitan
 
 Comparer directement les PIB/tête convertis dans une même monnaie n'est cependant pas toujours pertinent, car les prix diffèrent fortement d'un pays à l'autre. On calcule alors le **PIB en parité de pouvoir d'achat (PPA)**, qui corrige ces écarts de prix.
 
-Exemple (2023) : le PIB par habitant de l'Inde converti en dollars était de 2 484 $, contre 81 695 $ pour les États-Unis. Avec 2 484 $, on ne peut pas vivre aux États-Unis, mais on peut vivre (modestement) en Inde, car les prix y sont plus bas. Il faudrait 10 175 $ pour acheter aux États-Unis la même quantité de biens que ce que 2 484 $ permet d'acheter en Inde : 10 175 $ est donc le PIB par tête indien mesuré en PPA.
+Exemple (2023) : le PIB par habitant de l'Inde converti en dollars était de 2 484 \$, contre 81 695 \$ pour les États-Unis. Avec 2 484 \$, on ne peut pas vivre aux États-Unis, mais on peut vivre (modestement) en Inde, car les prix y sont plus bas. Il faudrait 10 175 \$ pour acheter aux États-Unis la même quantité de biens que ce que 2 484 \$ permet d'acheter en Inde : 10 175 \$ est donc le PIB par tête indien mesuré en PPA.
 
 | Pays (2023) | PIB/tête (USD) | PIB/tête en PPA (USD) |
 |---|---|---|

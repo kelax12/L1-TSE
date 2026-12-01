@@ -286,7 +286,7 @@ La politique ne coûte rien à l'État, mais seulement environ 25 % des ménages
 
 46. Quels étaient les prix effectifs de raccordement dans l'expérience kényane ?
 
-398 $ pour le groupe témoin, 284 $ (subvention de 29 %), 171 $ (subvention de 57 %) et 0 $ (subvention de 100 %).
+398 \$ pour le groupe témoin, 284 \$ (subvention de 29 %), 171 \$ (subvention de 57 %) et 0 \$ (subvention de 100 %).
 
 
 
