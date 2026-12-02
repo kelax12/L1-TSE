@@ -217,3 +217,29 @@ L'efficience.
 36. Quelle justification pour la production de services non marchands ?
 
 La production de biens publics et l'équité.
+
+
+
+## Examen final : déficit, dette, budget
+
+37. Différence entre déficit public et dette publique ?
+
+Le déficit est un flux (recettes < dépenses des APU sur une année) ; la dette est un stock (accumulation des déficits).
+
+
+
+38. Quels sont les critères de Maastricht ?
+
+Déficit public ≤ 3 % du PIB ; dette publique ≤ 60 % du PIB.
+
+
+
+39. Que contient le budget de l'État au sens strict ?
+
+Dépenses : fonctionnement, personnel, investissement, charge de la dette. Recettes : impôts et amendes. Ni cotisations ni prestations (Sécurité sociale).
+
+
+
+40. Les amendes entrent-elles dans le taux de prélèvements obligatoires ?
+
+Non : seulement les impôts et les cotisations sociales.

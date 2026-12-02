@@ -1,4 +1,6 @@
-# Macro — Annales : compétences à maîtriser (DS1 et DS2)
+# Macro — Annales : compétences à maîtriser (DS1, DS2 et examen final)
+
+> **Examen final** (11/12/2024 et 10/12/2025) : un exercice unique de 20 points sur la cascade des comptes d'un pays fictif + RDM, PIB, RNB, OBS, compte financier, poids de l'État, Maastricht, budget de l'État. Voir le cours dédié [cascade-des-comptes-20-sur-20.md](cascade-des-comptes-20-sur-20.md) et l'entraînement [examen-final-exos-types.md](examen-final-exos-types.md) (structure des sujets, exos types, sujet de révision corrigé).
 
 Sources : `CC1 MACRO 25-26 FINAL.pdf` + `CC1 MACRO 25-26 corrigé ETUDIANTS.pdf` (DS1 du 15/10/2025, 1 h), `CC2 24-25 CORRIGE ETUDIANTS.pdf` (DS2 du 06/11/2024), `DS2.2025-2026 CORRIGE étudiants.pdf` (DS2 du 19/11/2025). Exercices de TD proches : Dossier 2 (chap. 2) et Dossier 3 (chap. 3).
 

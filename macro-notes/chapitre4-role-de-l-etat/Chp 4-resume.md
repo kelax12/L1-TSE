@@ -42,3 +42,7 @@ Politique budgétaire (dépenses ↑, impôts ↓ en récession) ; politique mon
 ## 3. Les domaines d'intervention de l'État
 
 Lois et réglementations (efficience) ; services non marchands (biens publics, équité) ; équipements collectifs ; redistribution par les transferts (équité).
+
+## Déficit, dette, Maastricht
+
+Déficit = flux (BF des APU), dette = stock. Maastricht : déficit ≤ 3 % du PIB, dette ≤ 60 %. Budget de l'État au sens strict : sans cotisations ni prestations.

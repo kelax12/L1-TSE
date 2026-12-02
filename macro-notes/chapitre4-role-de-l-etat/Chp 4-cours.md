@@ -60,6 +60,27 @@ Trois rapports :
 | Dépenses publiques / PIB | ensemble des dépenses de l'État au sens large rapporté au PIB |
 | Taux de prélèvements obligatoires | (impôts + cotisations sociales) / PIB |
 
+Calcul à l'examen (corrigés 2024 et 2025) :
+
+- **dépenses publiques** = CI + rémunérations des salariés + intérêts versés + prestations sociales + FBCF des APU (+ aides à l'investissement versées) ;
+- **prélèvements obligatoires** = tous les impôts (TVA, TICPE, droits de douane, taxe foncière, IR, IS, impôts en capital) + cotisations sociales, **sans les amendes**.
+
+### 1.3 Déficit, dette et critères de Maastricht
+
+- **Déficit public** : un **flux**. Sur une année, les recettes des APU sont inférieures à leurs dépenses. En comptabilité nationale, c'est le **besoin de financement des APU** (solde du compte de capital).
+- **Dette publique** : un **stock**, accumulation année après année des déficits.
+- **Critères de Maastricht** : déficit public ≤ **3 % du PIB** ; dette publique ≤ **60 % du PIB**.
+
+Exemples d'examen : déficit 40 / PIB 6 105 = 0,66 % → critère respecté (2025) ; excédent de 2,5 % mais dette 9 000 / 11 000 = 81,8 % → critère de dette non respecté (2024).
+
+### 1.4 Le budget de l'État au sens strict
+
+| Dépenses | Recettes |
+|---|---|
+| Fonctionnement (CI), personnel (RS), investissement (FBCF), charge de la dette (intérêts) | Impôts : TVA, TICPE, droits de douane, taxe foncière, IR, IS, impôts en capital ; amendes |
+
+Les **cotisations** et **prestations sociales** n'y figurent pas (elles relèvent de la Sécurité sociale, pas de l'État au sens strict). Si dépenses > recettes, le budget est en déficit (2025 : 3 305 − 2 845 = 460).
+
 ## 2. Les fondements théoriques de l'intervention de l'État
 
 Initialement limité aux **fonctions régaliennes** (défense, affaires étrangères, police, justice, administration, monnaie), le rôle de l'État s'étend dès le XIXᵉ siècle au domaine économique : redistribution des revenus, production de services publics (éducation, santé, postes et télécommunications).
@@ -154,4 +175,5 @@ Les transferts (revenus secondaires) ne sont pas la contrepartie d'une participa
 <!-- SOURCES INTÉGRÉES
 - Chap3.21-22.PartI.macro ✅.pdf
 - CC1 MACRO 25-26 corrigé ETUDIANTS ✅.pdf (question sur la régulation de la concurrence)
+- Correction Examen final 2024 2025 ETUDIANTS i.pdf et CORRECTION EXAMEN de MACROECONOMIE du 10 décembre 2025 ETUDIANTS.pdf (poids de l'État, Maastricht, budget)
 -->
