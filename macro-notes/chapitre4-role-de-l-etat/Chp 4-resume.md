@@ -46,3 +46,7 @@ Lois et réglementations (efficience) ; services non marchands (biens publics, �
 ## Déficit, dette, Maastricht
 
 Déficit = flux (BF des APU), dette = stock. Maastricht : déficit ≤ 3 % du PIB, dette ≤ 60 %. Budget de l'État au sens strict : sans cotisations ni prestations.
+
+## 4. Budget de l'État
+
+LOLF : PLF, lois rectificatives, loi de règlement. Principes : annualité, unité, universalité. Dépenses par missions → programmes → actions ; fongibilité asymétrique (personnel seulement à la baisse). Recettes fiscales (TVA en tête) et non fiscales (ventes, dividendes, privatisations) ; contribution UE = recette négative. Déficit budgétaire (État central) ≠ déficit public (toutes les APU). France : déficit public 5,1 % du PIB (2025), dette 119 %. Pacte de stabilité : recommandations → dépôt non rémunéré (plafond 0,5 % du PIB) → amende ; échappatoires : force majeure, récession forte.

@@ -243,3 +243,59 @@ Dépenses : fonctionnement, personnel, investissement, charge de la dette. Recet
 40. Les amendes entrent-elles dans le taux de prélèvements obligatoires ?
 
 Non : seulement les impôts et les cotisations sociales.
+
+
+
+## Budget de l'État et finances publiques (Macro 17-18)
+
+41. Que veut dire « régalien » ?
+
+Réservé au roi, donc à la seule puissance publique : police, justice, défense, battre monnaie.
+
+42. Pourquoi un monopole naturel pour l'eau à Toulouse ?
+
+Plusieurs firmes devraient chacune construire leurs canalisations : coûts fixes énormes répercutés dans le prix. Un monopole régulé (prix = Cm) coûte moins cher.
+
+43. Comment l'asymétrie d'information détruit-elle le marché des voitures d'occasion ?
+
+Les acheteurs méfiants refusent le prix demandé, les vendeurs de bonnes voitures se retirent, il ne reste que les mauvaises. Réponse : contrôle technique obligatoire.
+
+44. Quels sont les trois principes budgétaires ?
+
+Annualité, unité, universalité (toutes les recettes financent toutes les dépenses, sans affectation).
+
+45. Comment sont présentées les dépenses de l'État ?
+
+Par missions, découpées en programmes (gérés par un ministre ordonnateur), découpés en actions.
+
+46. Pourquoi la fongibilité est-elle asymétrique ?
+
+Le ministre peut redéployer les crédits d'un programme, mais les dépenses de personnel ne peuvent être modifiées qu'à la baisse.
+
+47. Quelles sont les trois recettes non fiscales ?
+
+Ventes de biens et services marchands, dividendes de l'État actionnaire, recettes de privatisation.
+
+48. Comment est traitée la contribution de la France au budget de l'UE ?
+
+Comme une recette négative (prélèvement sur recettes), pas comme une dépense.
+
+49. Différence entre déficit budgétaire et déficit public ?
+
+Budgétaire : État central seulement. Public : toutes les APU (centrale, locales, Sécurité sociale).
+
+50. Déficit et dette publics de la France (chiffres du cours) ?
+
+Déficit 5,1 % du PIB en 2025 ; dette ≈ 3 500 milliards, 119 % du PIB.
+
+51. Quelles sont les sanctions du pacte de stabilité ?
+
+Recommandations, puis dépôt non rémunéré à la BCE (0,1 % du PIB + part variable, plafond 0,5 %), puis amende. Aucun État n'a jamais payé d'amende.
+
+52. Quelles sont les deux échappatoires aux sanctions ?
+
+La force majeure et une récession forte et durable.
+
+53. Qui détient la dette française ?
+
+Plus de la moitié : des non-résidents ; puis banques, assurances, OPC ; les ménages marginalement.

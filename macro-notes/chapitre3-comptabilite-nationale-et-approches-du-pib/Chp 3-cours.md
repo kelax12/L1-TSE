@@ -695,6 +695,7 @@ Données : production pour emploi final propre 350 ; loyers d'appartements loué
 - Macro 13-transcript-DRAFT ✅.txt (transcription très dégradée : seule la fin, sur les principes de la cascade, est exploitable)
 - Macro 14-transcript-DRAFT ✅.txt
 - Macro 15-transcript-DRAFT ✅.txt
+- Macro 16-transcript-DRAFT ✅.txt (fin de la cascade des APU et reconstitution du PIB/RNB : contenu déjà couvert par 7.4-7.10)
 - Chap2.21-22.macro ✅.pdf
 - Dossier3.21-22 ✅.pdf
 - CC2 24-25 CORRIGE ETUDIANTS ✅.pdf (annales)
