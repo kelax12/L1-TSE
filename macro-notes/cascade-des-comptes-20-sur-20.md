@@ -237,3 +237,61 @@ Dépenses : **fonctionnement (CI)**, **personnel (RS)**, **investissement (FBCF)
 | Vente d'or pour combler un BF | Financier |
 
 Entraînement complet : [examen-final-exos-types.md](examen-final-exos-types.md).
+
+---
+
+## Cascade des comptes par secteur (formules seules, pour ne pas se mélanger)
+
+> Règle d'or : chaque solde devient la **première ressource** du compte suivant. Une même opération est un **emploi** pour celui qui paie et une **ressource** pour celui qui reçoit.
+
+### 1. Ménages
+
+| # | Compte | Formule du solde |
+|---|---|---|
+| 1 | Production *(entrepreneurs individuels)* | VA = Production − CI |
+| 2 | Exploitation | Revenu mixte / EBE = VA − RS versées − (AIP − subventions d'exploitation) |
+| 3 | Affectation des revenus primaires | **RP** = Revenu mixte/EBE **+ RS reçues** + revenus de la propriété reçus (intérêts, dividendes, loyers de la terre) − revenus de la propriété versés (intérêts d'emprunt) |
+| 4 | Distribution secondaire | **RD** = RP − impôts sur le revenu et le patrimoine − cotisations sociales **+ prestations sociales reçues** ± autres transferts courants |
+| 5 | Utilisation du revenu | **Épargne** = RD − Consommation finale |
+| 6 | Capital | **CF / BF** = Épargne ± transferts en capital (− droits de succession versés) − FBCF (logement neuf) |
+
+Pièges : les ménages **reçoivent** les RS (compte 3) et **paient** cotisations et impôts sur le revenu (compte 4). Taux d'épargne = Épargne / RD.
+
+### 2. Entreprises (sociétés non financières, SNF)
+
+| # | Compte | Formule du solde |
+|---|---|---|
+| 1 | Production | VA = Production − CI |
+| 2 | Exploitation | **EBE** = VA − RS versées − (AIP − subventions d'exploitation) |
+| 3 | Affectation des revenus primaires | **RP** = EBE + revenus de la propriété reçus − revenus de la propriété versés (intérêts d'emprunt, **dividendes versés**) |
+| 4 | Distribution secondaire | **RD** = RP − impôt sur les bénéfices (IS) ± autres transferts courants |
+| 5 | Utilisation du revenu | **Épargne** = RD *(pas de consommation finale : les entreprises ne consomment pas, Épargne = RD)* |
+| 6 | Capital | **CF / BF** = Épargne + aides à l'investissement reçues − FBCF − ΔS |
+
+Pièges : les SNF **versent** les RS (compte 2), **pas de CF** au compte 5, et sont en général à **besoin** de financement.
+
+### 3. Administrations publiques (APU)
+
+| # | Compte | Formule du solde |
+|---|---|---|
+| 1 | Production *(non marchande, évaluée au coût)* | VA = Production non marchande − CI |
+| 2 | Exploitation | **EBE** = VA − RS versées (fonctionnaires) − (AIP − subventions) *(EBE faible : production évaluée au coût)* |
+| 3 | Affectation des revenus primaires | **RP** = EBE **+ impôts sur la production et les importations (TVA, AIP…) − subventions versées** + revenus de la propriété reçus − **intérêts de la dette publique versés** |
+| 4 | Distribution secondaire | **RD** = RP **+ impôts sur le revenu et les bénéfices reçus + cotisations sociales reçues − prestations sociales versées** ± autres transferts (amendes reçues…) |
+| 5 | Utilisation du revenu | **Épargne** = RD − Consommation finale (services non marchands : éducation, santé, défense) |
+| 6 | Capital | **CF / BF** = Épargne + droits de succession reçus − aides à l'investissement versées − FBCF publique |
+
+Pièges : les impôts arrivent **en deux fois** (sur la production au compte 3, sur le revenu au compte 4). Le BF des APU = **déficit public**.
+
+### Récapitulatif : qui reçoit quoi, à quel compte
+
+| Opération | Ménages | SNF | APU |
+|---|---|---|---|
+| RS | ressource (3) | emploi (2) | emploi (2) |
+| Dividendes | ressource (3) | emploi (3) | — |
+| Impôts sur la production − subventions | — | emploi (2) | ressource (3) |
+| Impôt sur le revenu / IS | emploi (4) | emploi (4) | ressource (4) |
+| Cotisations sociales | emploi (4) | — | ressource (4) |
+| Prestations sociales | ressource (4) | — | emploi (4) |
+| Consommation finale | emploi (5) | **aucune** | emploi (5) |
+| FBCF | emploi (6) | emploi (6) | emploi (6) |
