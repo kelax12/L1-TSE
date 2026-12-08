@@ -290,7 +290,7 @@ Par l'excédent brut d'exploitation (EBE).
 
 48. Quelle est la formule définitive de l'approche revenu ?
 
-$PIB = RS + EBE + \text{impôts sur la production} - \text{subventions}$.
+$PIB = RS + EBE + \text{impôts sur la production et les importations} - \text{subventions (sur les produits + d'exploitation)}$.
 
 
 

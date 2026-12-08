@@ -146,7 +146,7 @@ Attention : dans les OBS on met les impôts **sur les produits** uniquement (pas
 | Approche | Formule | 2025 |
 |---|---|---|
 | Production | Σ VA + impôts sur les produits − subventions sur les produits | (1 000 + 2 800 + 1 500) + (715 + 55 + 35) = **6 105** |
-| Revenu | RS + EBE + impôts sur la production et les importations − subventions | (200 + 1 730 + 1 500) + (800 + 570 + 0) + (715 + 55 + 35 + 500) = **6 105** |
+| Revenu | RS + EBE + impôts sur la production et les importations − subventions (sur les produits + d'exploitation) | (200 + 1 730 + 1 500) + (800 + 570 + 0) + (715 + 55 + 35 + 500) = **6 105** |
 | Dépense | C + FBCF + ΔS + X − M (= C + FBC + X − M) | (2 700 + 3 120) + (120 + 130 + 155) − 200 + (565 − 485) = **6 105** |
 
 Pièges : AIP **dans le revenu, pas dans la production** ; C des APU dans la dépense ; déstockage en négatif.

@@ -55,7 +55,7 @@ $PIB + M = CF + FBCF + \Delta S + X$ → $PIB = CF + FBCF + \Delta S + (X - M)$.
 
 ### 3.3 Intégrer l'État : prix de base et prix de marché
 
-PIB et consommation finale au prix de marché ; production et VA au prix de base → $PIB = \sum VA + \text{impôts sur les produits} - \text{subventions}$.
+PIB et consommation finale au prix de marché ; production et VA au prix de base → $PIB = \sum VA + \text{impôts sur les produits} - \text{subventions sur les produits}$.
 
 ### 3.4 Les impôts sur la production
 
@@ -65,13 +65,13 @@ PIB et consommation finale au prix de marché ; production et VA au prix de base
 
 ### 3.5 Corriger l'approche revenu
 
-$PIB = RS + EBE + \text{impôts sur la production} - \text{subventions}$ : on fait apparaître le revenu de chaque agent (ménages, entreprises, État).
+$PIB = RS + EBE + \text{impôts sur la production et les importations} - \text{subventions (sur les produits + d'exploitation)}$ : on fait apparaître le revenu de chaque agent (ménages, entreprises, État).
 
 ### 3.6 Les trois approches définitives
 
-- Production : $\sum VA + \text{impôts sur les produits} - \text{subventions}$.
+- Production : $\sum VA + \text{impôts sur les produits} - \text{subventions sur les produits}$.
 - Dépense : $CF + FBCF + \Delta S + (X - M)$.
-- Revenu : $RS + EBE + \text{impôts sur la production} - \text{subventions}$.
+- Revenu : $RS + EBE + \text{impôts sur la production et les importations} - \text{subventions (sur les produits + d'exploitation)}$.
 - France 2018 : 2 353 Md€ par les trois approches.
 
 ## 4. Précisions sur le PIB : la production non marchande

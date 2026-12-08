@@ -193,7 +193,7 @@ où $X - M$ est le **solde de la balance commerciale**.
 
 Le PIB est une valeur monétaire, calculée à partir des prix payés, par exemple à la caisse. Or ces prix contiennent des impôts (surtout la **TVA**, visible sur le ticket). On distingue donc :
 
-$$\text{prix de marché} = \text{prix de base} + \text{impôts sur les produits} - \text{subventions}$$
+$$\text{prix de marché} = \text{prix de base} + \text{impôts sur les produits} - \text{subventions sur les produits}$$
 
 - Avec des impôts sur les produits, le prix de marché est supérieur au prix de base ; avec des subventions, il est inférieur.
 - **Toujours au prix de marché** : le PIB, la consommation finale des ménages (vous payez la TVA, les taxes sur les carburants, sur les produits gras et sucrés…).
@@ -244,7 +244,12 @@ L'approche revenu est la plus imprécise de l'économie simplifiée ; trois corr
 - les « salaires » renvoient au salaire net ; on les remplace par la **rémunération des salariés (RS)**, c'est-à-dire le **salaire brut** (salaire net + cotisations sociales), le coût du travail pour l'employeur ;
 - le « profit » est remplacé par l'**excédent brut d'exploitation (EBE)**, une sorte de marge brute agrégée des entreprises.
 
-$$PIB = RS + EBE + \text{impôts sur la production} - \text{subventions}$$
+$$PIB = RS + EBE + \text{impôts sur la production et les importations} - \text{subventions (sur les produits + d'exploitation)}$$
+
+> **Quelles subventions dans quel PIB ?**
+> - **Approche production** : seulement les **subventions sur les produits** (et les impôts sur les produits : TVA, droits de douane, TICPE), car elles font passer la VA du prix de base au prix de marché. Les subventions d'exploitation sont **déjà dans la VA** (prix de base).
+> - **Approche revenu** : **toutes les subventions** = sur les produits **+ d'exploitation**, car l'EBE est calculé *après* avoir retiré les AIP nets des subventions d'exploitation (EBE = VA − RS − AIP + subventions d'exploitation). On les retire donc pour retomber sur le même PIB.
+> - **Approche dépense** : aucune subvention n'apparaît (C, FBCF, ΔS, X − M sont déjà au prix de marché).
 
 **Pourquoi ne pas simplifier en $PIB = VA$, puisque $EBE = VA - RS - \ldots$ ?** Parce que l'approche revenu a pour but de faire apparaître **chaque catégorie de revenu** et l'agent qui la perçoit : la RS revient aux ménages (salariés), l'EBE aux entreprises, les impôts sur la production à l'État.
 
@@ -254,7 +259,7 @@ $$PIB = RS + EBE + \text{impôts sur la production} - \text{subventions}$$
 |---|---|
 | Production | $PIB = \sum VA + \text{impôts sur les produits} - \text{subventions sur les produits}$ |
 | Dépense (demande, utilisation) | $PIB = CF + FBCF + \Delta S + (X - M)$ |
-| Revenu | $PIB = RS + EBE + \text{impôts sur la production} - \text{subventions}$ |
+| Revenu | $PIB = RS + EBE + \text{impôts sur la production et les importations} - \text{subventions (sur les produits + d'exploitation)}$ |
 
 L'INSEE procède de la même manière : en 2018, le PIB français vaut **2 353 milliards d'euros** quelle que soit l'approche utilisée. Si vos trois résultats diffèrent, ne « forcez » pas les chiffres pour qu'ils coïncident : vous ne sauriez plus où était l'erreur.
 
@@ -476,7 +481,7 @@ Elles décrivent la distribution des revenus entre les agents.
 
 - les salariés : **rémunération des salariés** ;
 - les entreprises et propriétaires du capital : **EBE** ;
-- l'État : **impôts sur la production** (nets de subventions).
+- l'État : **impôts sur la production et les importations** (nets des subventions sur les produits **et** d'exploitation).
 
 Les revenus primaires engendrés sur le territoire forment le PIB (approche revenu). Les revenus primaires **reçus par les agents résidents** forment le **revenu national brut (RNB)** :
 
