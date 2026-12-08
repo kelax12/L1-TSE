@@ -9,7 +9,7 @@
 | ❓ Question | 📝 Réponse |
 |---|---|
 | **Racine $q$-ième ?** | Pour $a\in\mathbb R_+$, $q\in\mathbb N^*$ : l'**unique** $x\geq 0$ tel que $x^q=a$. Notée $\sqrt[q]{a}=a^{1/q}$. Ex. $16^{1/2}=4$, $125^{1/3}=5$. |
-| **Puissance rationnelle ?** | $a>0$, $p\in\mathbb Z$, $q\in\mathbb N^*$ : $a^{p/q}=(a^p)^{1/q}=(a^{1/q})^p$. Ex. $125^{2/3}=5^2=25$. Ne dépend pas de l'écriture de la fraction. |
+| **Puissance rationnelle ?** | $a>0$, $p\in\mathbb Z$, $q\in\mathbb N^*$ : $\boxed{a^{p/q}=\sqrt[q]{a^p}=\left(\sqrt[q]{a}\right)^p}$ $=(a^p)^{1/q}=(a^{1/q})^p$ (le **dénominateur** donne la racine, le **numérateur** la puissance). Inverse : $a^{-p/q}=\frac{1}{\sqrt[q]{a^p}}$. Ex. $125^{2/3}=5^2=25$. Ne dépend pas de l'écriture de la fraction. |
 | **Puissance réelle ?** | $a>0$, $\alpha\in\mathbb R$ : $\boxed{a^\alpha=e^{\alpha\ln a}}$. Si $\alpha>0$ : $0^\alpha=0$. Donc $\ln(a^\alpha)=\alpha\ln a$ et $(e^b)^\beta=e^{b\beta}$. |
 | **Règles de calcul ?** | $a,b>0$ : $a^\alpha a^\beta=a^{\alpha+\beta}$, $\frac{a^\alpha}{a^\beta}=a^{\alpha-\beta}$, $(a^\alpha)^\beta=a^{\alpha\beta}$, $(ab)^\alpha=a^\alpha b^\alpha$, $\left(\frac ab\right)^\alpha=\frac{a^\alpha}{b^\alpha}$. |
 | ⚠️ **Pour quels $a$ est-ce défini ?** | Dépend de $\alpha$ : $\alpha\in\mathbb N^*$ → tout $a\in\mathbb R$ ; $\alpha\in\mathbb Z$ → $a\in\mathbb R^*$ ; $\alpha\in\mathbb R$ quelconque → $a\in\mathbb R_+^*$ (et $0^\alpha=0$ si $\alpha>0$). |
